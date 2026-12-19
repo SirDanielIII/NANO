@@ -31,6 +31,8 @@ We've replaced a few mods, and the new ones don't always play nicely with the or
 <details>
 <summary>Why are some mods missing?</summary>
 
+- **1.16.5** — The available Searchables files aren't compatible. Controlling doesn't need it on this version.
+
 - **1.18.2 and earlier** — Not Enough Crashes actually caused crashes. So did Memory Leak Fix on 1.17.1 and 1.18.2.
 - **1.17.1** — C2ME and Technopig could cause problems at startup or in-game.
 - **1.18.2** — Sound Physics could leave you with no sound at all.
@@ -180,7 +182,7 @@ These are needed for some mods to work properly.
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Runs mods written in Kotlin, including Capes and OptiGUI. | [modmuss50](https://modrinth.com/user/modmuss50) |
 | [MatLib](https://modrinth.com/mod/matlib) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | Provides the shared code used by Enhanced Block Entities Reloaded. | [Mat0u5](https://modrinth.com/user/Mat0u5) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | Loads Forge-style configuration files for Remove Reloading Screen. | [Fuzs](https://modrinth.com/user/Fuzs) |
-| [Searchables](https://modrinth.com/mod/searchables) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Provides the search and filtering tools used by Controlling. | [jaredlll08](https://modrinth.com/user/jaredlll08) |
+| [Searchables](https://modrinth.com/mod/searchables) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Provides the search and filtering tools used by Controlling. | [jaredlll08](https://modrinth.com/user/jaredlll08) |
 | [Sodium Options API](https://modrinth.com/mod/sodium-options-api) | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | Lets add-ons put their own settings in Sodium's video options. | [Txni](https://modrinth.com/user/Txni) |
 | [TCDCommons API](https://modrinth.com/mod/tcdcommons) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | Provides shared components for Better Statistics Screen. | [TheCSDev](https://modrinth.com/user/TheCSDev) |
 | [Text Placeholder API](https://modrinth.com/mod/placeholder-api) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | Enables [QuickText formatting](https://placeholders.pb4.eu/user/quicktext/) in Mod Menu descriptions. | [Patbox](https://modrinth.com/user/Patbox) |
