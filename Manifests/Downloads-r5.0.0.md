@@ -1,56 +1,32 @@
 # NANO r5.0.0 downloads
 
-[NANO](../README.md) · [Legacy versions](../LegacyVersions.md) · [Releases](https://github.com/SirDanielIII/NANO/releases/) · [ZIP checksums](#zip-checksums)
+[NANO](../README.md) · [Legacy versions](../LegacyVersions.md) · [Releases](https://github.com/SirDanielIII/NANO/releases/)
 
-This is a snapshot of the files in the 14 r5.0.0 ZIPs. Each Minecraft version links to its own list of downloads. The folder names match the ZIP, and **Root** contains the core mods.
+Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** lists the core mods. The other folders contain the extras.
 
 ## Current
 
-| Minecraft | ZIP file | Size | Core | Add-ons |
-| --- | --- | ---: | ---: | ---: |
-| [1.21.10](#minecraft-12110) | `NANO-1.21.10-r5.0.0.zip` | 327.6 MiB | 61 | 16 |
-| [1.21.11](#minecraft-12111) | `NANO-1.21.11-r5.0.0.zip` | 343.7 MiB | 59 | 16 |
-| [26.1.2](#minecraft-2612) | `NANO-26.1.2-r5.0.0.zip` | 331.9 MiB | 58 | 15 |
-| [26.2](#minecraft-262) | `NANO-26.2-r5.0.0.zip` | 314.7 MiB | 58 | 15 |
-| [26.3](#minecraft-263) | `NANO-26.3-r5.0.0.zip` | 314.5 MiB | 59 | 14 |
-| [26.4](#minecraft-264) | `NANO-26.4-r5.0.0.zip` | 272.1 MiB | 39 | 11 |
+| Minecraft | Core | Add-ons | Total |
+| --- | ---: | ---: | ---: |
+| [1.21.10](#minecraft-12110) | 61 | 16 | 77 |
+| [1.21.11](#minecraft-12111) | 59 | 16 | 75 |
+| [26.1.2](#minecraft-2612) | 58 | 15 | 73 |
+| [26.2](#minecraft-262) | 58 | 15 | 73 |
+| [26.3](#minecraft-263) | 59 | 14 | 73 |
+| [26.4](#minecraft-264) | 39 | 11 | 50 |
 
 ## Legacy
 
-| Minecraft | ZIP file | Size | Core | Add-ons |
-| --- | --- | ---: | ---: | ---: |
-| [1.16.5](#minecraft-1165) | `NANO-1.16.5-r5.0.0-legacy.zip` | 62.8 MiB | 36 | 14 |
-| [1.17.1](#minecraft-1171) | `NANO-1.17.1-r5.0.0-legacy.zip` | 69.6 MiB | 41 | 13 |
-| [1.18.2](#minecraft-1182) | `NANO-1.18.2-r5.0.0-legacy.zip` | 75.1 MiB | 48 | 12 |
-| [1.19.4](#minecraft-1194) | `NANO-1.19.4-r5.0.0-legacy.zip` | 78.6 MiB | 55 | 13 |
-| [1.20.6](#minecraft-1206) | `NANO-1.20.6-r5.0.0-legacy.zip` | 84.2 MiB | 58 | 12 |
-| [1.21.1](#minecraft-1211) | `NANO-1.21.1-r5.0.0-legacy.zip` | 324.6 MiB | 56 | 16 |
-| [1.21.4](#minecraft-1214) | `NANO-1.21.4-r5.0.0-legacy.zip` | 324.8 MiB | 57 | 17 |
-| [1.21.5](#minecraft-1215) | `NANO-1.21.5-r5.0.0-legacy.zip` | 323.9 MiB | 60 | 17 |
-
-## ZIP checksums
-
-<details>
-<summary>SHA-256 for all 14 ZIP files</summary>
-
-```text
-e9b52722b9a9ecfa7f8a4ab7d0a141d381a1f2a13903e84b15d258e089e7bb9f  NANO-1.16.5-r5.0.0-legacy.zip
-c717d82ccea9af054acdc60d5d11bdf9e9df368dbd60982d42efa58c17691948  NANO-1.17.1-r5.0.0-legacy.zip
-930f5e74a3c577e2b9a7dd70bbb48e4de9ccc4f9b7d31515089835953de0ef96  NANO-1.18.2-r5.0.0-legacy.zip
-156bcbc25afe0867bff6b24b3c6ab004deaa68f6a5f7d6dff9bfa3ba86f0f0ee  NANO-1.19.4-r5.0.0-legacy.zip
-1c1a11c6436889fbb3ddec50a7725c77c3c9127273184c36b01e702dac321613  NANO-1.20.6-r5.0.0-legacy.zip
-66c8a38a484bc9a6d126c6f7b73507a86e535c0aa295eeb931caeacd28854d5b  NANO-1.21.1-r5.0.0-legacy.zip
-a7730d0efbc0c0c22adff604601d47e0afd0c4e3135b09f4d6a27e61e69471c1  NANO-1.21.4-r5.0.0-legacy.zip
-71e9967687bd07ced7b6637ac00ffea374648c02952cff70d5e758cf8550c8de  NANO-1.21.5-r5.0.0-legacy.zip
-244d2d8c9af2c7cc9ba4851c881b9a56bd680a4cc10013cbc33e64689b75622b  NANO-1.21.10-r5.0.0.zip
-379f8960e5cecb5054c76152536ff42589ed26b90f53c45b253d5c1c2304b540  NANO-1.21.11-r5.0.0.zip
-6a80110b4d58cb490b999f1251dbb96283546f04a6aa7c97115900cc9fcff4a6  NANO-26.1.2-r5.0.0.zip
-dd29bbe3c7c48d1802815e3c7371e9bd9c20aef0ca4d138e586e151604367525  NANO-26.2-r5.0.0.zip
-16f02ab4a94d6a4d42b94595fd3253d3f5ee354d31efbd94cac3e240fb0ae05d  NANO-26.3-r5.0.0.zip
-5fc38b22cbbe212f62960235cdcb3ac83a4d8d728418cce239264fad140dd885  NANO-26.4-r5.0.0.zip
-```
-
-</details>
+| Minecraft | Core | Add-ons | Total |
+| --- | ---: | ---: | ---: |
+| [1.16.5](#minecraft-1165) | 38 | 12 | 50 |
+| [1.17.1](#minecraft-1171) | 41 | 13 | 54 |
+| [1.18.2](#minecraft-1182) | 48 | 12 | 60 |
+| [1.19.4](#minecraft-1194) | 55 | 13 | 68 |
+| [1.20.6](#minecraft-1206) | 58 | 12 | 70 |
+| [1.21.1](#minecraft-1211) | 56 | 16 | 72 |
+| [1.21.4](#minecraft-1214) | 58 | 16 | 74 |
+| [1.21.5](#minecraft-1215) | 60 | 16 | 76 |
 
 ## Sources by Minecraft version
 
@@ -540,6 +516,7 @@ Disable Custom Worlds Advice matches the r4.0.0 file. Its Fabric metadata covers
 | Root | fast-ip-ping | [`fast-ip-ping-v1.0.13-mc1.16.5-fabric.jar`](https://cdn.modrinth.com/data/9mtu0sUO/versions/DbkauCm7/fast-ip-ping-v1.0.13-mc1.16.5-fabric.jar) |
 | Root | FerriteCore | [`ferritecore-2.1.1-fabric.jar`](https://cdn.modrinth.com/data/uXXizFIs/versions/3UkWIj4a/ferritecore-2.1.1-fabric.jar) |
 | Root | Hydrogen | [`hydrogen-fabric-mc1.16.5-0.2.jar`](https://cdn.modrinth.com/data/AZomiSrC/versions/mc1.16.5-v0.2.0/hydrogen-fabric-mc1.16.5-0.2.jar) |
+| Root | ImmediatelyFast Backport | [`immediatelyfast-1.16.5.jar`](https://cdn.modrinth.com/data/hDXyEfJT/versions/M586EXfS/immediatelyfast-1.16.5.jar) |
 | Root | Indium | [`indium-1.0.0+mc1.16.5.jar`](https://cdn.modrinth.com/data/Orvt0mRa/versions/1.0.0%2Bmc1.16.5/indium-1.0.0%2Bmc1.16.5.jar) |
 | Root | Iris Shaders | [`iris-mc1.16.5-1.4.5.jar`](https://cdn.modrinth.com/data/YL57xq9U/versions/1turazSM/iris-mc1.16.5-1.4.5.jar) |
 | Root | Krypton | [`krypton-0.1.2.jar`](https://cdn.modrinth.com/data/fQEb0iXm/versions/0.1.2/krypton-0.1.2.jar) |
@@ -550,6 +527,7 @@ Disable Custom Worlds Advice matches the r4.0.0 file. Its Fabric metadata covers
 | Root | Mod Menu | [`modmenu-1.16.23.jar`](https://cdn.modrinth.com/data/mOgUt4GM/versions/1.16.23/modmenu-1.16.23.jar) |
 | Root | ModernFix | [`modernfix-fabric-5.18.0+mc1.16.5.jar`](https://cdn.modrinth.com/data/nmDcB62a/versions/mDqpjmKe/modernfix-fabric-5.18.0%2Bmc1.16.5.jar) |
 | Root | More Chat History | [`morechathistory-1.16.5-1.1.0.jar`](https://cdn.modrinth.com/data/8qkXwOnk/versions/mc1.16.5-1.1.0/morechathistory-1.16.5-1.1.0.jar) |
+| Root | MoreCulling + Noisium Backport | [`moreculling-noisium-backport-1.7.0-2.7.0+mc1.16.5-backport.jar`](https://cdn.modrinth.com/data/53tfboJ9/versions/bkLrOPfp/moreculling-noisium-backport-1.7.0-2.7.0%2Bmc1.16.5-backport.jar) |
 | Root | Nuit | [`fabricskyboxes-0.7.2+mc1.16.5.jar`](https://cdn.modrinth.com/data/YBz7DOs8/versions/Ka2D2R3Q/fabricskyboxes-0.7.2%2Bmc1.16.5.jar) |
 | Root | Nuit Interop | [`fsb-interop-1.3.3+mc1.16.5-build.42.jar`](https://cdn.modrinth.com/data/HpdHOPOp/versions/LOVp1OSn/fsb-interop-1.3.3%2Bmc1.16.5-build.42.jar) |
 | Root | Ok Zoomer | [`okzoomer-4.0.1+1.16.2.jar`](https://cdn.modrinth.com/data/aXf2OSFU/versions/4.0.1%2B1.16.2/okzoomer-4.0.1%2B1.16.2.jar) |
@@ -573,8 +551,6 @@ Disable Custom Worlds Advice matches the r4.0.0 file. Its Fabric metadata covers
 | Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.16.5-2.6.22.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/4cPSgvFX/voicechat-fabric-1.16.5-2.6.22.jar) |
 | Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.16.5-2.1.5.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/JdESi4kv/pv-addon-replaymod-1.16.5-2.1.5.jar) |
 | Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.16.4-2.6.20.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/9iPcalHg/replaymod-1.16.4-2.6.20.jar) |
-| Experimental | ImmediatelyFast Backport | [`immediatelyfast-1.16.5.jar`](https://cdn.modrinth.com/data/hDXyEfJT/versions/M586EXfS/immediatelyfast-1.16.5.jar) |
-| Experimental | MoreCulling + Noisium Backport | [`moreculling-noisium-backport-1.7.0-2.7.0+mc1.16.5-backport.jar`](https://cdn.modrinth.com/data/53tfboJ9/versions/bkLrOPfp/moreculling-noisium-backport-1.7.0-2.7.0%2Bmc1.16.5-backport.jar) |
 
 ### Minecraft 1.17.1
 
@@ -949,6 +925,7 @@ Memory Leak Fix and AdvancementInfo match the r4.0.0 files. Modrinth lists both 
 | Root | Better Statistics Screen | [`betterstats-3.13.9+fabric-1.21.4.jar`](https://cdn.modrinth.com/data/n6PXGAoM/versions/uYsQXJHr/betterstats-3.13.9%2Bfabric-1.21.4.jar) |
 | Root | Capes | [`capes-1.5.5+1.21.4-fabric.jar`](https://cdn.modrinth.com/data/89Wsn8GD/versions/W8c8LF0s/capes-1.5.5%2B1.21.4-fabric.jar) |
 | Root | Centered Crosshair | [`centered-crosshair+1.21.3-1.1.0.jar`](https://cdn.modrinth.com/data/xUTHly0N/versions/TfQCng3o/centered-crosshair%2B1.21.3-1.1.0.jar) |
+| Root | CitFancy | [`citfancy-1.21.4.jar`](https://cdn.modrinth.com/data/isuqRlgV/versions/w3IHPoZS/citfancy-1.21.4.jar) |
 | Root | Cloth Config API | [`cloth-config-17.0.144-fabric.jar`](https://cdn.modrinth.com/data/9s6osm5g/versions/TJ6o2sr4/cloth-config-17.0.144-fabric.jar) |
 | Root | Concurrent Chunk Management Engine (C2ME) | [`c2me-fabric-mc1.21.4-0.3.2+alpha.0.44.jar`](https://cdn.modrinth.com/data/VSNURh3q/versions/WfGkrMP6/c2me-fabric-mc1.21.4-0.3.2%2Balpha.0.44.jar) |
 | Root | Continuity | [`continuity-3.0.0+1.21.4.jar`](https://cdn.modrinth.com/data/1IjD5062/versions/esC1Vejm/continuity-3.0.0%2B1.21.4.jar) |
@@ -1015,12 +992,11 @@ Memory Leak Fix and AdvancementInfo match the r4.0.0 files. Modrinth lists both 
 | Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.4-2.6.23.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/Ax2S4lln/replaymod-1.21.4-2.6.23.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.4.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/ifmZXBGO/Flashback-0.39.10-for-MC1.21.4.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
-| Experimental | CitFancy | [`citfancy-1.21.4.jar`](https://cdn.modrinth.com/data/isuqRlgV/versions/w3IHPoZS/citfancy-1.21.4.jar) |
 | Experimental | Distant Horizons | [`DistantHorizons-3.4.1-1.21.4-fabric-neoforge.jar`](https://cdn.modrinth.com/data/uCdwusMi/versions/bQqTkp1S/DistantHorizons-3.4.1-1.21.4-fabric-neoforge.jar) |
 
 ### Minecraft 1.21.5
 
-[Legacy](#legacy) · 77 JARs
+[Legacy](#legacy) · 76 JARs
 
 | Folder | Mod | Download |
 | --- | --- | --- |
@@ -1099,5 +1075,4 @@ Memory Leak Fix and AdvancementInfo match the r4.0.0 files. Modrinth lists both 
 | Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.5-2.6.28.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/60TwgrA2/replaymod-1.21.5-2.6.28.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.5.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/ZK2cfl5y/Flashback-0.39.10-for-MC1.21.5.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
-| Experimental | CitFancy | [`citfancy-1.21.4.jar`](https://cdn.modrinth.com/data/isuqRlgV/versions/w3IHPoZS/citfancy-1.21.4.jar) |
 | Experimental | Distant Horizons | [`DistantHorizons-3.4.1-1.21.5-fabric-neoforge.jar`](https://cdn.modrinth.com/data/uCdwusMi/versions/KF25px6r/DistantHorizons-3.4.1-1.21.5-fabric-neoforge.jar) |

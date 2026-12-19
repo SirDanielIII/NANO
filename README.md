@@ -6,7 +6,7 @@ The definitive Fabric performance modpack that aims to eliminate the need for Op
 
 #### Fabric Loader: `0.20.1` for all 14 Minecraft versions
 
-[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](#how-to-install--use) · [Mod lists](#minecraft-versions) · [Mod downloads and ZIP checksums](Manifests/Downloads-r5.0.0.md)
+[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](#how-to-install--use) · [Mod lists](#minecraft-versions) · [Mod downloads](Manifests/Downloads-r5.0.0.md)
 
 <a name="changelog"></a>
 
@@ -20,7 +20,7 @@ The definitive Fabric performance modpack that aims to eliminate the need for Op
 - Updated NANO for **1.21.10** and added support for **1.21.11**.
 - Added support for **26.1.2, 26.2, 26.3 and 26.4**.
 - Updated all eight [legacy packages](LegacyVersions.md) for **1.16.5 through 1.21.5** and added `-legacy` to their filenames.
-- Added [direct mod downloads and ZIP checksums](Manifests/Downloads-r5.0.0.md) for all 14 packages.
+- Added [direct mod downloads](Manifests/Downloads-r5.0.0.md) for all 14 packages.
 
 #### ✅ Additions & Replacements
 
@@ -36,11 +36,11 @@ The definitive Fabric performance modpack that aims to eliminate the need for Op
 
 #### 📦 Earlier Versions
 
-- Added ImmediatelyFast Backport and MoreCulling + Noisium Backport as experimental options on 1.16.5.
+- Added ImmediatelyFast Backport and MoreCulling + Noisium Backport to the core mods for 1.16.5.
 - Corrected the 1.17.1 mod list to reflect the Sound Physics Remastered build in the archive.
 - Added Fast Noise on 1.19.4 and replaced Noisium with Noisiumed on 1.20.6 through 1.21.5.
 - Removed Polytone from 1.19.4 and 1.20.6, Nvidium from 1.20.6 and Indium from 1.21.1.
-- Added CitFancy as an experimental option on 1.21.4 and 1.21.5.
+- Restored custom item textures on 1.21.4 with CitFancy.
 - Restored OptiFine skies with Nuit Interop Continued on 1.21.5.
 - Added [ScreenshotToClipboard](https://modrinth.com/mod/screenshottoclipboard) on 1.21.5 because of [Screencopy's startup crash with Fabrishot](https://github.com/ImUrX/screencopy/issues/16).
 

@@ -4,7 +4,7 @@
 
 #### Fabric Loader: `0.20.1` for all 8 Minecraft versions
 
-[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](README.md#how-to-install--use) · [Current mod list](README.md#mod-list) · [Mod downloads and ZIP checksums](Manifests/Downloads-r5.0.0.md#legacy) · [Revision 4.0.0](Revisions/Revision%204.0.0.md)
+[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](README.md#how-to-install--use) · [Current mod list](README.md#mod-list) · [Mod downloads](Manifests/Downloads-r5.0.0.md#legacy) · [Revision 4.0.0](Revisions/Revision%204.0.0.md)
 
 All eight legacy downloads end in `-legacy.zip`. If you're playing on 1.21.5, you'd grab `NANO-1.21.5-r5.0.0-legacy.zip`.
 
@@ -38,7 +38,7 @@ We've replaced a few mods, and the new ones don't always play nicely with the or
 - **1.20.6 and later** — [Starlight development ended after 1.20.4](https://gist.github.com/Spottedleaf/6cc1acdd03a9b7ac34699bf5e8f1b85c).
 - **1.21.1** — Remove Reloading Screen caused crashes. The [fix on GitHub](https://github.com/dima-dencep/rrls/issues/232) was for a different combination of mods.
 - **1.21.4** — [ScalableLux](https://modrinth.com/mod/scalablelux) speeds up lighting. Scalable Cat's Force, which came with r4.0.0, is an unrelated Scala library.
-- **1.21.4 and 1.21.5** — [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) skips both versions. The [other fork](https://modrinth.com/mod/cit-resewn-fork) lists them, but the files require different versions of Minecraft. You can try CitFancy in the [Experimental](#experimental-mods) folder.
+- **1.21.4 and 1.21.5** — [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) skips both versions. The [other fork](https://modrinth.com/mod/cit-resewn-fork) lists them, but the files require different versions of Minecraft. We're using CitFancy on 1.21.4. It relies on parts of Minecraft's item renderer that changed in 1.21.5.
 
 </details>
 
@@ -56,7 +56,7 @@ On **1.20.6**, NANO still uses the same files for Memory Leak Fix and Advancemen
 
 `✅ → Included` `🟡 → Awaiting Update` `❌ → Not Included`
 
-You'll find the [Optional](#optional), [Proximity Chat & Replay](#proximity-chat--replay-mods) and [Experimental](#experimental-mods) mods in separate folders. Pick whichever ones you want to add.
+You'll find the [Optional](#optional) and [Proximity Chat & Replay](#proximity-chat--replay-mods) mods in separate folders. On 1.21.1, 1.21.4 and 1.21.5, you'll also find Distant Horizons in [Experimental](#experimental-mods).
 
 [Performance](#performance) · [OptiFine Features](#optifine-features) · [Utility](#utility) · [Extra Features](#extra-features) · [Libraries](#libraries) · [Optional](#optional) · [Replays](#replays) · [Proximity Chat](#proximity-chat) · [Experimental Mods](#experimental-mods)
 
@@ -74,6 +74,7 @@ These mods aim towards making your FPS go brrrr.
 | [Hydrogen](https://modrinth.com/mod/hydrogen) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Reduces memory use in modded games. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces the memory Minecraft uses to store block states and models. | [malte0811](https://modrinth.com/user/malte0811) |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Batches drawing commands for the HUD, particles and other frequently drawn elements. | [RaphiMC](https://modrinth.com/user/RaphiMC) |
+| [ImmediatelyFast Backport](https://modrinth.com/mod/immediatelyfast-backport) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Batches rendering work for the HUD and other on-screen elements. | [assemblycsharp](https://modrinth.com/user/assemblycsharp) |
 | [Indium](https://modrinth.com/mod/indium) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | Adds Fabric Rendering API support to older Sodium builds. Incompatible with Sodium 0.6 and later. | [comp500](https://modrinth.com/user/comp500) |
 | [Krypton](https://modrinth.com/mod/krypton) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces the work needed to send and receive network packets. | [astei](https://modrinth.com/user/astei) |
 | [LazyDFU](https://modrinth.com/mod/lazydfu) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | Shortens startup by delaying the code that upgrades old world data. | [astei](https://modrinth.com/user/astei) |
@@ -82,6 +83,7 @@ These mods aim towards making your FPS go brrrr.
 | [ModernFix](https://modrinth.com/mod/modernfix) | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | Speeds up startup, reduces memory use and fixes bugs in modded Minecraft. | [embeddedt](https://modrinth.com/user/embeddedt) |
 | [ModernFix-mVUS](https://modrinth.com/mod/modernfix-mvus) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | Brings ModernFix’s startup and memory improvements to 1.21.5. Use only one ModernFix build. | [Coredex](https://modrinth.com/user/Coredex) |
 | [More Culling](https://modrinth.com/mod/moreculling) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Skips drawing hidden block faces and other details outside your view. | [fxmorin](https://modrinth.com/user/fxmorin) |
+| [MoreCulling + Noisium Backport](https://modrinth.com/mod/moreculling-noisium-backport) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Skips drawing the sides of blocks you can't see and speeds up terrain generation. | [assemblycsharp](https://modrinth.com/user/assemblycsharp) |
 | [Noisiumed](https://modrinth.com/mod/noisiumed) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | Speeds up terrain generation in singleplayer. Replaces the original Noisium. | [imbavirus](https://modrinth.com/user/imbavirus) |
 | [Fast Noise](https://modrinth.com/mod/zfastnoise) | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | Speeds up terrain generation on 1.19.4. Do not combine with Noisium. | [ZenXArch](https://modrinth.com/user/ZenXArch) |
 | [Nvidium](https://modrinth.com/mod/nvidium) | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
@@ -104,6 +106,7 @@ These mods should emulate all if not most of OptiFine's features.
 | [Animatica](https://modrinth.com/mod/animatica) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Plays custom texture animations from OptiFine and MCPatcher packs. | [FoundationGames](https://modrinth.com/user/FoundationGames) |
 | [Capes](https://modrinth.com/mod/capes) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Displays capes from OptiFine, LabyMod and other cape providers. | [caelthecolher](https://modrinth.com/user/caelthecolher) |
 | [CIT Resewn](https://modrinth.com/mod/cit-resewn) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | Lets packs change item textures based on rules such as an item's name. | [shsupercm](https://modrinth.com/user/shsupercm) |
+| [CitFancy](https://modrinth.com/mod/citfancy) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | Loads OptiFine custom item textures. Some advanced rules may be missing. Leave out CIT Resewn. | [TigreSoto1](https://modrinth.com/user/TigreSoto1) |
 | [Continuity](https://modrinth.com/mod/continuity) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Connects textures across adjacent blocks and supports glowing block and item textures. | [peppercode1](https://modrinth.com/user/peppercode1) |
 | [Entity Model Features (EMF)](https://modrinth.com/mod/entity-model-features) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads custom mob models and animations from OptiFine resource packs. | [Traben](https://modrinth.com/user/Traben) |
 | [Entity Sound Features (ESF)](https://modrinth.com/mod/esf) | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | Lets packs vary mob sounds using OptiFine-style rules. | [Traben](https://modrinth.com/user/Traben) |
@@ -236,12 +239,8 @@ Pick the voice chat mod your server uses. If it's **Simple Voice Chat** and you'
 
 A folder containing alternative/experimental mods (in regard to the modpack) that may be of interest.
 
-- On **1.16.5**, I'd try the two mods in this folder one at a time.
-- On **1.20.6 and earlier**, Distant Horizons doesn't work with the versions of Iris that come with NANO.
+On **1.20.6 and earlier**, Distant Horizons doesn't work with the versions of Iris that come with NANO.
 
 | Name | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.4 | 1.20.6 | 1.21.1 | 1.21.4 | 1.21.5 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ImmediatelyFast Backport](https://modrinth.com/mod/immediatelyfast-backport) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Batches rendering work for the HUD and other on-screen elements. | [assemblycsharp](https://modrinth.com/user/assemblycsharp) |
-| [MoreCulling + Noisium Backport](https://modrinth.com/mod/moreculling-noisium-backport) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Skips drawing the sides of blocks you can't see and speeds up terrain generation. | [assemblycsharp](https://modrinth.com/user/assemblycsharp) |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | Draws distant terrain at lower detail so you can see beyond the normal render distance. <br/><br/>⚠️ [See shader compatibility here](https://gist.github.com/Steveplays28/52db568f297ded527da56dbe6deeec0e). | [jeseibel](https://modrinth.com/user/jeseibel) |
-| [CitFancy](https://modrinth.com/mod/citfancy) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | Loads OptiFine custom item textures. Some advanced rules may be missing. Leave out CIT Resewn. | [TigreSoto1](https://modrinth.com/user/TigreSoto1) |
