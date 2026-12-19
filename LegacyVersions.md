@@ -216,6 +216,8 @@ I'd pick either **Replay Mod** or **Flashback**.
 [C2ME](https://modrinth.com/mod/c2me-fabric) and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) work just fine together. You can keep both if you use Replay Mod.
 **If you use Flashback, you'll need to remove both.**
 
+On **1.21.1**, use the bundled Replay Mod build. Newer builds can crash when joining a world with ViaFabricPlus. A [similar upstream report](https://github.com/ReplayMod/ReplayMod/issues/1169) describes the same packet registry error.
+
 You only need the `pv-addon` if you want to record **Plasmo Voice**. Grab it from the same folder as your replay mod.
 
 - On **1.20.6**, you can still record gameplay, but there's no Plasmo Voice add-on for Replay Mod.
@@ -230,7 +232,7 @@ You only need the `pv-addon` if you want to record **Plasmo Voice**. Grab it fro
 
 ### Proximity Chat
 
-Pick the voice chat mod your server uses. If it's **Simple Voice Chat** and you're on **1.21.4 or 1.21.5**, leave out Sound Physics Remastered.
+Pick the voice chat mod your server uses. On **1.21.4**, the bundled Simple Voice Chat build works with Sound Physics Remastered. On **1.21.5**, leave out Sound Physics Remastered if you're using Simple Voice Chat.
 
 | Name | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.4 | 1.20.6 | 1.21.1 | 1.21.4 | 1.21.5 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

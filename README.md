@@ -25,6 +25,8 @@ The definitive Fabric performance modpack that aims to eliminate the need for Op
 #### ✅ Additions & Replacements
 
 - Updated compatible mod builds across current and legacy versions.
+- Kept a compatible Simple Voice Chat build on 1.21.4 so it can run with Sound Physics Remastered.
+- Kept an earlier Replay Mod build on 1.21.1 to avoid a crash when joining worlds with ViaFabricPlus.
 - Added AppleSkin, WorldEdit, Technopig, No Chat Reports, Remove Reloading Screen and ViaFabricPlus on 26.4.1, with the libraries they need.
 
 - Restored custom item textures with [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) and replaced Rp Vanilla CIT Fix with [Resource Packs Fusion](https://modrinth.com/mod/rpf) on 1.21.10 through 26.3.

@@ -913,7 +913,7 @@ CIT Resewn for this version comes from the [r4.0.0 ZIP](https://github.com/SirDa
 | Proximity Chat & Replays | Plasmo Voice | [`plasmovoice-fabric-1.21.1-2.2.1.jar`](https://cdn.modrinth.com/data/1bZhdhsH/versions/YBiBLtbB/plasmovoice-fabric-1.21.1-2.2.1.jar) |
 | Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.1-2.6.28.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/qhaeuCW2/voicechat-fabric-1.21.1-2.6.28.jar) |
 | Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.21.1-2.1.5.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/jMyeVN81/pv-addon-replaymod-1.21.1-2.1.5.jar) |
-| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21-2.6.28.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/DKvQ3lQq/replaymod-1.21-2.6.28.jar) |
+| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21-2.6.20.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/817Sc9Lc/replaymod-1.21-2.6.20.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.1.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/nPzvTtsX/Flashback-0.39.10-for-MC1.21.1.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
 | Experimental | Distant Horizons | [`DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar`](https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar) |
@@ -992,7 +992,7 @@ CIT Resewn for this version comes from the [r4.0.0 ZIP](https://github.com/SirDa
 | Optional | UniLib | [`UniLib-1.2.1+1.21.4-fabric.jar`](https://cdn.modrinth.com/data/nT86WUER/versions/5oNmnfwo/UniLib-1.2.1%2B1.21.4-fabric.jar) |
 | Optional | WorldEdit | [`worldedit-mod-7.3.11.jar`](https://cdn.modrinth.com/data/1u6JkXh5/versions/bxlboAan/worldedit-mod-7.3.11.jar) |
 | Proximity Chat & Replays | Plasmo Voice | [`plasmovoice-fabric-1.21.4-2.2.1.jar`](https://cdn.modrinth.com/data/1bZhdhsH/versions/wMS8g89B/plasmovoice-fabric-1.21.4-2.2.1.jar) |
-| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.4-2.6.28.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/SyxfxQpw/voicechat-fabric-1.21.4-2.6.28.jar) |
+| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.4-2.6.24.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/rpQynQWV/voicechat-fabric-1.21.4-2.6.24.jar) |
 | Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.21.1-2.1.5.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/jMyeVN81/pv-addon-replaymod-1.21.1-2.1.5.jar) |
 | Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.4-2.6.23.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/Ax2S4lln/replaymod-1.21.4-2.6.23.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.4.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/ifmZXBGO/Flashback-0.39.10-for-MC1.21.4.jar) |
