@@ -21,8 +21,8 @@ We've replaced a few mods, and the new ones don't always play nicely with the or
 - **1.17.1** — The file named `soundphysics` is actually [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered/files/3804238). Don't install the original Sound Physics alongside it.
 - **1.19.4** — You don't need ZConfig for Fast Noise on this version. CIT Resewn also comes with its own defaults.
 - **1.20.6 through 1.21.5** — NANO already includes Noisiumed, so leave out Noisium, Noisium Forked and Fast Noise.
-- **1.20.6** — Keep the versions of Sodium, Indium, Iris and Sodium Extra that come with NANO. Polytone conflicts with Sodium, and the copy of Nvidium from r4.0.0 needs an older version of Sodium.
-- **1.21.1** — Sodium now does what Indium used to do, so you can leave Indium out. If you update Nuit, update Nuit Interop too.
+- **1.20.6** — Keep the versions of Sodium, Indium, Iris and Sodium Extra that come with NANO. Polytone conflicts with Sodium, and Nvidium still needs an older version of Sodium.
+- **1.21.1** — Sodium now does what Indium used to do, so you can leave Indium out. If you update Nuit, update Nuit Interop too. Nvidium is waiting for support for the bundled Sodium build.
 - **1.21.4 and 1.21.5** — Stick with MixinTrace Reloaded. Fabric sees it and the original MixinTrace as the same mod.
 - **1.21.5** — For OptiFine skies, you'll need both Nuit and Nuit Interop Continued. If you're using Enhanced Block Entities Reloaded, keep MatLib too.
 
@@ -33,12 +33,12 @@ We've replaced a few mods, and the new ones don't always play nicely with the or
 
 - **1.16.5** — The available Searchables files aren't compatible. Controlling doesn't need it on this version.
 
-- **1.18.2 and earlier** — Not Enough Crashes actually caused crashes. So did Memory Leak Fix on 1.17.1 and 1.18.2.
-- **1.17.1** — C2ME and Technopig could cause problems at startup or in-game.
+- **1.18.2 and earlier** — Earlier NANO tests crashed with Not Enough Crashes, and with Memory Leak Fix on 1.17.1 and 1.18.2. Those mods are still left out.
+- **1.17.1** — C2ME and Technopig are still left out after crashes in earlier NANO tests.
 - **1.18.2** — Sound Physics could leave you with no sound at all.
 - **1.19.4** — The copy of Polytone in r4.0.0 was for Forge on Minecraft 1.19.2.
 - **1.20.6 and later** — [Starlight development ended after 1.20.4](https://gist.github.com/Spottedleaf/6cc1acdd03a9b7ac34699bf5e8f1b85c).
-- **1.21.1** — Remove Reloading Screen caused crashes. The [fix on GitHub](https://github.com/dima-dencep/rrls/issues/232) was for a different combination of mods.
+- **1.21.1** — Remove Reloading Screen is still left out after crashes in earlier NANO tests. The [published fix](https://github.com/dima-dencep/rrls/issues/232) addresses a different combination of mods.
 - **1.21.4** — [ScalableLux](https://modrinth.com/mod/scalablelux) speeds up lighting. Scalable Cat's Force, which came with r4.0.0, is an unrelated Scala library.
 - **1.21.4 and 1.21.5** — [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) skips both versions. The [other fork](https://modrinth.com/mod/cit-resewn-fork) lists them, but the files require different versions of Minecraft. We're using CitFancy on 1.21.4. It relies on parts of Minecraft's item renderer that changed in 1.21.5.
 
@@ -88,7 +88,7 @@ These mods aim towards making your FPS go brrrr.
 | [MoreCulling + Noisium Backport](https://modrinth.com/mod/moreculling-noisium-backport) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Skips drawing the sides of blocks you can't see and speeds up terrain generation. | [assemblycsharp](https://modrinth.com/user/assemblycsharp) |
 | [Noisiumed](https://modrinth.com/mod/noisiumed) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | Speeds up terrain generation in singleplayer. Replaces the original Noisium. | [imbavirus](https://modrinth.com/user/imbavirus) |
 | [Fast Noise](https://modrinth.com/mod/zfastnoise) | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | Speeds up terrain generation on 1.19.4. Do not combine with Noisium. | [ZenXArch](https://modrinth.com/user/ZenXArch) |
-| [Nvidium](https://modrinth.com/mod/nvidium) | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
+| [Nvidium](https://modrinth.com/mod/nvidium) | ❌ | ❌ | ❌ | ✅ | ❌ | 🟡 | ❌ | ❌ | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
 | [Noxesium](https://modrinth.com/mod/noxesium) | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer bugs and lets compatible servers customize parts of the interface. | [Aeltumn](https://modrinth.com/user/Aeltumn) |
 | [Sodium](https://modrinth.com/mod/sodium) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Replaces the world renderer to improve frame rates and reduce stutter. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
 | [Phosphor](https://modrinth.com/mod/phosphor) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Speeds up Minecraft's lighting calculations on 1.16.5. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
@@ -213,10 +213,9 @@ If you're using LambdaControls on **1.16.5 or 1.17.1**, it might not pick up you
 
 I'd pick either **Replay Mod** or **Flashback**.
 
-[C2ME](https://modrinth.com/mod/c2me-fabric) and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) work just fine together. You can keep both if you use Replay Mod.
-**If you use Flashback, you'll need to remove both.**
+[C2ME](https://modrinth.com/mod/c2me-fabric) and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) work just fine together. You can keep both with either recorder.
 
-On **1.21.1**, use the bundled Replay Mod build. Newer builds can crash when joining a world with ViaFabricPlus. A [similar upstream report](https://github.com/ReplayMod/ReplayMod/issues/1169) describes the same packet registry error.
+On **1.21.1 and 1.21.5**, use the bundled Replay Mod build. Newer builds can crash when joining a world with ViaFabricPlus. A [similar upstream report](https://github.com/ReplayMod/ReplayMod/issues/1169) describes the same packet registry error.
 
 You only need the `pv-addon` if you want to record **Plasmo Voice**. Grab it from the same folder as your replay mod.
 
@@ -232,7 +231,7 @@ You only need the `pv-addon` if you want to record **Plasmo Voice**. Grab it fro
 
 ### Proximity Chat
 
-Pick the voice chat mod your server uses. On **1.21.4**, the bundled Simple Voice Chat build works with Sound Physics Remastered. On **1.21.5**, leave out Sound Physics Remastered if you're using Simple Voice Chat.
+Pick the voice chat mod your server uses. On **1.21.4 and 1.21.5**, keep the bundled Simple Voice Chat build if you're using Sound Physics Remastered.
 
 | Name | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.4 | 1.20.6 | 1.21.1 | 1.21.4 | 1.21.5 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

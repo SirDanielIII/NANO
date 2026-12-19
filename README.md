@@ -25,8 +25,12 @@ The definitive Fabric performance modpack that aims to eliminate the need for Op
 #### ✅ Additions & Replacements
 
 - Updated compatible mod builds across current and legacy versions.
-- Kept a compatible Simple Voice Chat build on 1.21.4 so it can run with Sound Physics Remastered.
-- Kept an earlier Replay Mod build on 1.21.1 to avoid a crash when joining worlds with ViaFabricPlus.
+- Restored Nvidium on 1.21.10, 26.1.2 and 26.2.
+- Removed outdated Flashback restrictions from the current and legacy compatibility notes.
+- Kept compatible Simple Voice Chat builds on 1.21.4, 1.21.5 and 1.21.10 so they can run with Sound Physics Remastered.
+- Kept earlier Replay Mod builds on 1.21.1 and 1.21.5 to avoid crashes when joining worlds with ViaFabricPlus.
+- Matched Replay Mod and ViaFabricPlus builds on 1.21.10, 1.21.11 and 26.1.2 to avoid packet mapping errors.
+- Kept a compatible Simple Voice Chat build on 26.1.2 so it can run with Flashback.
 - Added AppleSkin, WorldEdit, Technopig, No Chat Reports, Remove Reloading Screen and ViaFabricPlus on 26.4.1, with the libraries they need.
 
 - Restored custom item textures with [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) and replaced Rp Vanilla CIT Fix with [Resource Packs Fusion](https://modrinth.com/mod/rpf) on 1.21.10 through 26.3.
@@ -153,6 +157,7 @@ These mods aim towards making your FPS go brrrr.
 | [Noisium Forked](https://modrinth.com/mod/noisiumforked) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | Speeds up world generation through 26.2. Use only one Noisium variant. | [Coredex](https://modrinth.com/user/Coredex) |
 | [Fast Noise](https://modrinth.com/mod/zfastnoise) | ❌ | ❌ | ❌ | ❌ | ✅ | 🟡 | Speeds up terrain generation. Requires ZConfig and replaces Noisium Forked. | [ZenXArch](https://modrinth.com/user/ZenXArch) |
 | [Noxesium](https://modrinth.com/mod/noxesium) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Fixes multiplayer bugs and lets compatible servers customize parts of the interface. | [Aeltumn](https://modrinth.com/user/Aeltumn) |
+| [Nvidium](https://modrinth.com/mod/nvidium) | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
 | [Sodium](https://modrinth.com/mod/sodium) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Replaces the world renderer to improve frame rates and reduce stutter. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up light updates when chunks load or blocks change. | [ishland](https://modrinth.com/user/ishland) |
 | [ThreadTweak](https://modrinth.com/mod/threadtweak) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | Adjusts how Minecraft schedules work across CPU threads. | [getchoo](https://modrinth.com/user/getchoo) |
@@ -255,8 +260,8 @@ Fun mods that can be useful, and don't really belong in the core NANO package.
 
 - It is recommended to choose **either** Flashback **or** Replay Mod for the best experience.
 
-- **If you use Flashback,** you must remove both [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric)
-  and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus). C2ME and ViaFabricPlus work together without Flashback.
+- You can keep [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric)
+  and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) with either recorder.
 
 ### Replays
 

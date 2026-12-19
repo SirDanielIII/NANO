@@ -8,10 +8,10 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 
 | Minecraft | Core | Add-ons | Total |
 | --- | ---: | ---: | ---: |
-| [1.21.10](#minecraft-12110) | 61 | 16 | 77 |
+| [1.21.10](#minecraft-12110) | 62 | 16 | 78 |
 | [1.21.11](#minecraft-12111) | 59 | 16 | 75 |
-| [26.1.2](#minecraft-2612) | 58 | 15 | 73 |
-| [26.2](#minecraft-262) | 58 | 15 | 73 |
+| [26.1.2](#minecraft-2612) | 59 | 15 | 74 |
+| [26.2](#minecraft-262) | 59 | 15 | 74 |
 | [26.3](#minecraft-263) | 59 | 14 | 73 |
 | [26.4.1](#minecraft-2641) | 47 | 11 | 58 |
 
@@ -32,7 +32,7 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 
 ### Minecraft 1.21.10
 
-[Current](#current) · 77 JARs
+[Current](#current) · 78 JARs
 
 | Folder | Mod | Download |
 | --- | --- | --- |
@@ -78,6 +78,7 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Root | Noisium Forked | [`noisium-fabric-2.8.1+mc1.21.10.jar`](https://cdn.modrinth.com/data/hasdd01q/versions/XZDwl0x7/noisium-fabric-2.8.1%2Bmc1.21.10.jar) |
 | Root | Not Enough Crashes | [`notenoughcrashes-fabric-4.4.9+1.21.10.jar`](https://cdn.modrinth.com/data/yM94ont6/versions/6MLxKD6g/notenoughcrashes-fabric-4.4.9%2B1.21.10.jar) |
 | Root | Noxesium | [`noxesium-fabric-2.8.0.jar`](https://cdn.modrinth.com/data/Kw7Sm3Xf/versions/WD3HP5qJ/noxesium-fabric-2.8.0.jar) |
+| Root | Nvidium | [`nvidium-0.4.2-beta4-1.21.9-1.21.10.jar`](https://cdn.modrinth.com/data/SfMw2IZN/versions/UyYcxWfJ/nvidium-0.4.2-beta4-1.21.9-1.21.10.jar) |
 | Root | OptiGUI | [`optigui-2.3.0-beta.10+1.21.9.jar`](https://cdn.modrinth.com/data/JuksLGBQ/versions/QM4pzEcr/optigui-2.3.0-beta.10%2B1.21.9.jar) |
 | Root | Polytone | [`polytone-1.21.10-3.6.3-fabric.jar`](https://cdn.modrinth.com/data/3qAYkBMB/versions/UQqL5tXd/polytone-1.21.10-3.6.3-fabric.jar) |
 | Root | Reese's Sodium Options | [`reeses-sodium-options-fabric-1.8.6+mc1.21.10.jar`](https://cdn.modrinth.com/data/Bh37bMuy/versions/nUGhyPwZ/reeses-sodium-options-fabric-1.8.6%2Bmc1.21.10.jar) |
@@ -107,9 +108,9 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Optional | UniLib | [`UniLib-1.2.1+1.21.10-fabric.jar`](https://cdn.modrinth.com/data/nT86WUER/versions/rFzqutFQ/UniLib-1.2.1%2B1.21.10-fabric.jar) |
 | Optional | WorldEdit | [`worldedit-mod-7.4.0-beta-01.jar`](https://cdn.modrinth.com/data/1u6JkXh5/versions/wlq4UM7x/worldedit-mod-7.4.0-beta-01.jar) |
 | Proximity Chat & Replays | Plasmo Voice | [`plasmovoice-fabric-1.21.9-2.1.8.jar`](https://cdn.modrinth.com/data/1bZhdhsH/versions/W5v3VgoJ/plasmovoice-fabric-1.21.9-2.1.8.jar) |
-| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.10-2.6.28.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/DJa09Bon/voicechat-fabric-1.21.10-2.6.28.jar) |
+| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.10-2.6.24.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/yUN25Nzt/voicechat-fabric-1.21.10-2.6.24.jar) |
 | Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.21.1-2.1.4.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/OeAfPp3n/pv-addon-replaymod-1.21.1-2.1.4.jar) |
-| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.10-2.6.28.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/PU61grpB/replaymod-1.21.10-2.6.28.jar) |
+| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.10-2.6.25.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/lwciuNZ7/replaymod-1.21.10-2.6.25.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.10.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/bogJfMGT/Flashback-0.39.10-for-MC1.21.10.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
 | Experimental | Distant Horizons | [`DistantHorizons-3.4.1-1.21.10-fabric-neoforge.jar`](https://cdn.modrinth.com/data/uCdwusMi/versions/Uqrh4WcV/DistantHorizons-3.4.1-1.21.10-fabric-neoforge.jar) |
@@ -177,7 +178,7 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Root | Technopig | [`technomodel-1.0.9.jar`](https://cdn.modrinth.com/data/BX3at1x4/versions/6aVmZdHM/technomodel-1.0.9.jar) |
 | Root | Text Placeholder API | [`placeholder-api-2.8.2+1.21.10.jar`](https://cdn.modrinth.com/data/eXts2L7r/versions/qxjzQ9xY/placeholder-api-2.8.2%2B1.21.10.jar) |
 | Root | ThreadTweak | [`threadtweak-fabric-0.1.8+mc1.21.11.jar`](https://cdn.modrinth.com/data/vSEH1ERy/versions/9t60vZ1h/threadtweak-fabric-0.1.8%2Bmc1.21.11.jar) |
-| Root | ViaFabricPlus | [`ViaFabricPlus-4.4.15.jar`](https://cdn.modrinth.com/data/rIC2XJV4/versions/RM6hveoK/ViaFabricPlus-4.4.15.jar) |
+| Root | ViaFabricPlus | [`ViaFabricPlus-4.4.14.jar`](https://cdn.modrinth.com/data/rIC2XJV4/versions/3MFqgZdf/ViaFabricPlus-4.4.14.jar) |
 | Root | Your Options Shall Be Respected (YOSBR) | [`yosbr-0.1.2.jar`](https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar) |
 | Optional | AppleSkin | [`appleskin-fabric-mc1.21.11-3.0.8.jar`](https://cdn.modrinth.com/data/EsAfCjCV/versions/59ti1rvg/appleskin-fabric-mc1.21.11-3.0.8.jar) |
 | Optional | CraftPresence | [`CraftPresence-2.7.1+1.21.11-fabric.jar`](https://cdn.modrinth.com/data/DFqQfIBR/versions/E0OvDYn8/CraftPresence-2.7.1%2B1.21.11-fabric.jar) |
@@ -191,14 +192,14 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Proximity Chat & Replays | Plasmo Voice | [`plasmovoice-fabric-1.21.11-2.2.1.jar`](https://cdn.modrinth.com/data/1bZhdhsH/versions/y1tjWXYx/plasmovoice-fabric-1.21.11-2.2.1.jar) |
 | Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.11-2.6.28.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/uaXPjKjo/voicechat-fabric-1.21.11-2.6.28.jar) |
 | Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.21.1-2.1.5.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/jMyeVN81/pv-addon-replaymod-1.21.1-2.1.5.jar) |
-| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.11-2.6.28.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/KJkQjrpd/replaymod-1.21.11-2.6.28.jar) |
+| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.11-2.6.27.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/LcmLujKZ/replaymod-1.21.11-2.6.27.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.11.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/JTAZ57qO/Flashback-0.39.10-for-MC1.21.11.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
 | Experimental | Distant Horizons | [`DistantHorizons-3.4.1-1.21.11-fabric-neoforge.jar`](https://cdn.modrinth.com/data/uCdwusMi/versions/nJU5El3j/DistantHorizons-3.4.1-1.21.11-fabric-neoforge.jar) |
 
 ### Minecraft 26.1.2
 
-[Current](#current) · 73 JARs
+[Current](#current) · 74 JARs
 
 | Folder | Mod | Download |
 | --- | --- | --- |
@@ -244,6 +245,7 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Root | Noxesium | [`noxesium-fabric-3.1.1.jar`](https://cdn.modrinth.com/data/Kw7Sm3Xf/versions/mixUBb3Y/noxesium-fabric-3.1.1.jar) |
 | Root | Nuit | [`nuit-fabric-1.0.0+mc26.1.2.jar`](https://cdn.modrinth.com/data/YBz7DOs8/versions/cr3MKmQk/nuit-fabric-1.0.0%2Bmc26.1.2.jar) |
 | Root | Nuit Interop | [`nuit-interop-fabric-1.0.2+mc26.1.2.jar`](https://cdn.modrinth.com/data/HpdHOPOp/versions/H4BUrlkH/nuit-interop-fabric-1.0.2%2Bmc26.1.2.jar) |
+| Root | Nvidium | [`nvidium-0.4.4-beta6-26.1.jar`](https://cdn.modrinth.com/data/SfMw2IZN/versions/VqbIfKxa/nvidium-0.4.4-beta6-26.1.jar) |
 | Root | OptiGUI | [`optigui-2.3.0-beta.11+26.1.jar`](https://cdn.modrinth.com/data/JuksLGBQ/versions/807BG4RL/optigui-2.3.0-beta.11%2B26.1.jar) |
 | Root | Polytone | [`polytone-26.1.2-6.9.5-fabric.jar`](https://cdn.modrinth.com/data/3qAYkBMB/versions/sFIv7CiW/polytone-26.1.2-6.9.5-fabric.jar) |
 | Root | Reese's Sodium Options | [`reeses-sodium-options-fabric-2.2.6+mc26.1.2.jar`](https://cdn.modrinth.com/data/Bh37bMuy/versions/qeZF1wFJ/reeses-sodium-options-fabric-2.2.6%2Bmc26.1.2.jar) |
@@ -258,7 +260,7 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Root | TCDCommons API | [`tcdcommons-5.5.6+fn-26.1.jar`](https://cdn.modrinth.com/data/Eldc1g37/versions/uSpV2sxA/tcdcommons-5.5.6%2Bfn-26.1.jar) |
 | Root | Technopig | [`technomodel-1.0.10.jar`](https://cdn.modrinth.com/data/BX3at1x4/versions/vxTF6h5f/technomodel-1.0.10.jar) |
 | Root | Text Placeholder API | [`placeholder-api-3.0.0+26.1.jar`](https://cdn.modrinth.com/data/eXts2L7r/versions/b3IPAHgB/placeholder-api-3.0.0%2B26.1.jar) |
-| Root | ViaFabricPlus | [`ViaFabricPlus-4.5.6.jar`](https://cdn.modrinth.com/data/rIC2XJV4/versions/G5gLDVZ9/ViaFabricPlus-4.5.6.jar) |
+| Root | ViaFabricPlus | [`ViaFabricPlus-4.5.5.jar`](https://cdn.modrinth.com/data/rIC2XJV4/versions/qzwoPtFn/ViaFabricPlus-4.5.5.jar) |
 | Root | Your Options Shall Be Respected (YOSBR) | [`yosbr-0.1.2.jar`](https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar) |
 | Optional | AppleSkin | [`appleskin-fabric-mc26.1.2-3.0.10.jar`](https://cdn.modrinth.com/data/EsAfCjCV/versions/zLlqqiTA/appleskin-fabric-mc26.1.2-3.0.10.jar) |
 | Optional | CraftPresence | [`CraftPresence-2.7.1+26.1.2-fabric.jar`](https://cdn.modrinth.com/data/DFqQfIBR/versions/hygeI23D/CraftPresence-2.7.1%2B26.1.2-fabric.jar) |
@@ -269,16 +271,16 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Optional | UniLib | [`UniLib-1.2.1+26.1.2-fabric.jar`](https://cdn.modrinth.com/data/nT86WUER/versions/dIHfRr0V/UniLib-1.2.1%2B26.1.2-fabric.jar) |
 | Optional | WorldEdit | [`worldedit-mod-7.4.3.jar`](https://cdn.modrinth.com/data/1u6JkXh5/versions/gjsLvJfW/worldedit-mod-7.4.3.jar) |
 | Proximity Chat & Replays | Plasmo Voice | [`plasmovoice-fabric-26.1-2.2.1.jar`](https://cdn.modrinth.com/data/1bZhdhsH/versions/W22aaqBA/plasmovoice-fabric-26.1-2.2.1.jar) |
-| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-2.6.28+26.1.2.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/9lI4aQ4y/voicechat-fabric-2.6.28%2B26.1.2.jar) |
+| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-2.6.23+26.1.2.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/XScGf8v7/voicechat-fabric-2.6.23%2B26.1.2.jar) |
 | Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-26.1.2-2.1.5.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/hObOcTVx/pv-addon-replaymod-26.1.2-2.1.5.jar) |
-| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-26.1-2.6.28.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/5LxshONI/replaymod-26.1-2.6.28.jar) |
+| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-26.1-2.6.27.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/EJmaQGbB/replaymod-26.1-2.6.27.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.43.3-for-MC26.1.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/2obIELyD/Flashback-0.43.3-for-MC26.1.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+26.1.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/6myrqoOD/pv-addon-flashback-1.0.0-beta.10%2B26.1.1.jar) |
 | Experimental | Distant Horizons | [`DistantHorizons-3.4.1-26.1.2-fabric-neoforge.jar`](https://cdn.modrinth.com/data/uCdwusMi/versions/1ezNA5K5/DistantHorizons-3.4.1-26.1.2-fabric-neoforge.jar) |
 
 ### Minecraft 26.2
 
-[Current](#current) · 73 JARs
+[Current](#current) · 74 JARs
 
 | Folder | Mod | Download |
 | --- | --- | --- |
@@ -324,6 +326,7 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.0. **Root** li
 | Root | Noxesium | [`noxesium-fabric-3.2.5.jar`](https://cdn.modrinth.com/data/Kw7Sm3Xf/versions/PcrMax4F/noxesium-fabric-3.2.5.jar) |
 | Root | Nuit | [`nuit-fabric-1.0.0+mc26.2.jar`](https://cdn.modrinth.com/data/YBz7DOs8/versions/khLul6uW/nuit-fabric-1.0.0%2Bmc26.2.jar) |
 | Root | Nuit Interop | [`nuit-interop-fabric-1.0.2+mc26.2.jar`](https://cdn.modrinth.com/data/HpdHOPOp/versions/WZWJljRD/nuit-interop-fabric-1.0.2%2Bmc26.2.jar) |
+| Root | Nvidium | [`nvidium-0.4.4-beta6-26.2.jar`](https://cdn.modrinth.com/data/SfMw2IZN/versions/2VTUVLLs/nvidium-0.4.4-beta6-26.2.jar) |
 | Root | OptiGUI | [`optigui-2.3.0-beta.11+26.2.jar`](https://cdn.modrinth.com/data/JuksLGBQ/versions/r0vqPhse/optigui-2.3.0-beta.11%2B26.2.jar) |
 | Root | Polytone | [`polytone-26.2-6.11.0-fabric.jar`](https://cdn.modrinth.com/data/3qAYkBMB/versions/7umVUVy9/polytone-26.2-6.11.0-fabric.jar) |
 | Root | Reese's Sodium Options | [`reeses-sodium-options-fabric-2.2.6+mc26.2.jar`](https://cdn.modrinth.com/data/Bh37bMuy/versions/py1X8ZGN/reeses-sodium-options-fabric-2.2.6%2Bmc26.2.jar) |
@@ -1075,9 +1078,9 @@ CIT Resewn for this version comes from the [r4.0.0 ZIP](https://github.com/SirDa
 | Optional | UniLib | [`UniLib-1.2.1+1.21.5-fabric.jar`](https://cdn.modrinth.com/data/nT86WUER/versions/uAAHhtoc/UniLib-1.2.1%2B1.21.5-fabric.jar) |
 | Optional | WorldEdit | [`worldedit-mod-7.3.14.jar`](https://cdn.modrinth.com/data/1u6JkXh5/versions/242z5LFa/worldedit-mod-7.3.14.jar) |
 | Proximity Chat & Replays | Plasmo Voice | [`plasmovoice-fabric-1.21.5-2.1.8.jar`](https://cdn.modrinth.com/data/1bZhdhsH/versions/fzenktTg/plasmovoice-fabric-1.21.5-2.1.8.jar) |
-| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.5-2.6.28.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/F4YyDEar/voicechat-fabric-1.21.5-2.6.28.jar) |
+| Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.5-2.6.24.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/KQGay9xc/voicechat-fabric-1.21.5-2.6.24.jar) |
 | Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.21.1-2.1.4.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/OeAfPp3n/pv-addon-replaymod-1.21.1-2.1.4.jar) |
-| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.5-2.6.28.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/60TwgrA2/replaymod-1.21.5-2.6.28.jar) |
+| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.5-2.6.22.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/7DrS5dcr/replaymod-1.21.5-2.6.22.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.5.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/ZK2cfl5y/Flashback-0.39.10-for-MC1.21.5.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
 | Experimental | Distant Horizons | [`DistantHorizons-3.4.1-1.21.5-fabric-neoforge.jar`](https://cdn.modrinth.com/data/uCdwusMi/versions/KF25px6r/DistantHorizons-3.4.1-1.21.5-fabric-neoforge.jar) |
