@@ -6,56 +6,9 @@ The definitive Fabric performance modpack that aims to eliminate the need for Op
 
 #### Fabric Loader: `0.20.1` for all 14 Minecraft versions
 
-[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](#how-to-install--use) · [Mod lists](#minecraft-versions) · [Mod downloads](Manifests/Downloads-r5.0.0.md)
-
 <a name="changelog"></a>
 
-### 🔄 Revision 5.0.0 Changelog
-
-<details>
-<summary>Changes since revision 4.0.0</summary>
-
-#### 📝 Minecraft Versions
-
-- Updated NANO for **1.21.10** and added support for **1.21.11**.
-- Added support for **26.1.2, 26.2, 26.3 and 26.4.1**, replacing 26.4.
-- Updated all eight [legacy packages](LegacyVersions.md) for **1.16.5 through 1.21.5** and added `-legacy` to their filenames.
-- Added [direct mod downloads](Manifests/Downloads-r5.0.0.md) for all 14 packages.
-
-#### ✅ Additions & Replacements
-
-- Updated compatible mod builds across current and legacy versions.
-- Restored Nvidium on 1.21.10, 26.1.2 and 26.2.
-- Removed outdated Flashback restrictions from the current and legacy compatibility notes.
-- Kept compatible Simple Voice Chat builds on 1.21.4, 1.21.5 and 1.21.10 so they can run with Sound Physics Remastered.
-- Kept earlier Replay Mod builds on 1.21.1 and 1.21.5 to avoid crashes when joining worlds with ViaFabricPlus.
-- Matched Replay Mod and ViaFabricPlus builds on 1.21.10, 1.21.11 and 26.1.2 to avoid packet mapping errors.
-- Kept a compatible Simple Voice Chat build on 26.1.2 so it can run with Flashback.
-- Added AppleSkin, WorldEdit, Technopig, No Chat Reports, Remove Reloading Screen and ViaFabricPlus on 26.4.1, with the libraries they need.
-
-- Restored custom item textures with [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) and replaced Rp Vanilla CIT Fix with [Resource Packs Fusion](https://modrinth.com/mod/rpf) on 1.21.10 through 26.3.
-- Restored animated textures with [Animatica Refabricated](https://modrinth.com/mod/animaticarefabricated) on 1.21.10 and later.
-- Brought back ThreadTweak on 1.21.10 and 1.21.11, along with Polytone on 1.21.10.
-- Restored custom skies with Skyboxify and YACL on 1.21.10. Nuit and Nuit Interop returned on 1.21.11.
-- Added Enhanced Block Entities Reloaded, MatLib and ModernFix-mVUS on 1.21.5 and later.
-- Added NeoToolTipFix on 1.21.10 and later to keep long tooltips on screen.
-- Replaced MixinTrace with MixinTrace Reloaded on 1.21.4 through 1.21.11 and MixinTrace Unofficial-TT-Port on 26.x.
-- Switched from Noisium Forked to [Fast Noise](https://modrinth.com/mod/zfastnoise) and ZConfig on 26.3.
-- Excluded Dark Loading Screen on 26.1.2 through 26.4.1 because it conflicts with Remove Reloading Screen.
-
-#### 📦 Earlier Versions
-
-- Added ImmediatelyFast Backport and MoreCulling + Noisium Backport to the core mods for 1.16.5.
-- Corrected the 1.17.1 mod list to reflect the Sound Physics Remastered build in the archive.
-- Added Fast Noise on 1.19.4 and replaced Noisium with Noisiumed on 1.20.6 through 1.21.5.
-- Removed Polytone from 1.19.4 and 1.20.6, Nvidium from 1.20.6, Indium from 1.21.1 and the incompatible Searchables build from 1.16.5.
-- Restored custom item textures on 1.21.4 with CitFancy.
-- Restored OptiFine skies with Nuit Interop Continued on 1.21.5.
-- Added [ScreenshotToClipboard](https://modrinth.com/mod/screenshottoclipboard) on 1.21.5 because of [Screencopy's startup crash with Fabrishot](https://github.com/ImUrX/screencopy/issues/16).
-
-[Revision 4.0.0 changelog and mod list](Revisions/Revision%204.0.0.md)
-
-</details>
+[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](#how-to-install--use) · [Mod lists](#minecraft-versions) · [Mod downloads](Manifests/Downloads-r5.0.0.md) · [Changelog](CHANGELOG.md)
 
 ## What is [OptiFine](https://www.optifine.net/home) & [Sodium](https://modrinth.com/mod/sodium)?
 
@@ -101,6 +54,13 @@ Both groups use revision 5.0.0. The `-legacy` suffix identifies packages for old
 
 ## How to Install & Use
 
+### Modrinth App
+
+Download the `.mrpack` for your Minecraft version from [NANO Releases](https://github.com/SirDanielIII/NANO/releases/) and open it with the [Modrinth App](https://modrinth.com/app).
+The profile includes Fabric Loader 0.20.1 and all the mods. Only the core mods are enabled. You can turn on extras in the app.
+
+### Manual ZIP installation
+
 1. [Install Fabric](https://fabricmc.net/use/installer/) with **Loader 0.20.1** for your exact Minecraft version.
 2. Download the matching **r5.0.0** ZIP from [NANO Releases](https://github.com/SirDanielIII/NANO/releases/) and extract it outside your game directory.
 3. Open your launcher's game directory. Move any previous mods to a backup folder outside `mods`. Create `mods` if it doesn't exist.
@@ -114,7 +74,7 @@ Both groups use revision 5.0.0. The `-legacy` suffix identifies packages for old
 | `Replay Mod` and `Flashback` inside `Proximity Chat & Replays` | Each folder contains one recorder and its Plasmo Voice add-on where available. Only Plasmo Voice needs the `pv-addon` JAR. |
 | `Experimental` | [Experimental mods](#experimental-mods) available for that Minecraft version. |
 
-The ZIP only includes folders with mods available for that version.
+See `NANO/Compatibility.txt` in the extracted ZIP or your Modrinth profile folder for notes about your version.
 
 <details>
 <summary>Where is the mods folder?</summary>
@@ -157,7 +117,7 @@ These mods aim towards making your FPS go brrrr.
 | [Noisium Forked](https://modrinth.com/mod/noisiumforked) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | Speeds up world generation through 26.2. Use only one Noisium variant. | [Coredex](https://modrinth.com/user/Coredex) |
 | [Fast Noise](https://modrinth.com/mod/zfastnoise) | ❌ | ❌ | ❌ | ❌ | ✅ | 🟡 | Speeds up terrain generation. Requires ZConfig and replaces Noisium Forked. | [ZenXArch](https://modrinth.com/user/ZenXArch) |
 | [Noxesium](https://modrinth.com/mod/noxesium) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Fixes multiplayer bugs and lets compatible servers customize parts of the interface. | [Aeltumn](https://modrinth.com/user/Aeltumn) |
-| [Nvidium](https://modrinth.com/mod/nvidium) | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
+| [Nvidium](https://modrinth.com/mod/nvidium) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
 | [Sodium](https://modrinth.com/mod/sodium) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Replaces the world renderer to improve frame rates and reduce stutter. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up light updates when chunks load or blocks change. | [ishland](https://modrinth.com/user/ishland) |
 | [ThreadTweak](https://modrinth.com/mod/threadtweak) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | Adjusts how Minecraft schedules work across CPU threads. | [getchoo](https://modrinth.com/user/getchoo) |

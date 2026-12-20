@@ -4,25 +4,26 @@
 
 #### Fabric Loader: `0.20.1` for all 8 Minecraft versions
 
-[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](README.md#how-to-install--use) · [Current mod list](README.md#mod-list) · [Mod downloads](Manifests/Downloads-r5.0.0.md#legacy) · [Revision 4.0.0](Revisions/Revision%204.0.0.md)
+[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](README.md#how-to-install--use) · [Current mod list](README.md#mod-list) · [Mod downloads](Manifests/Downloads-r5.0.0.md#legacy) · [Changelog](CHANGELOG.md)
 
-All eight legacy downloads end in `-legacy.zip`. If you're playing on 1.21.5, you'd grab `NANO-1.21.5-r5.0.0-legacy.zip`.
+All eight legacy versions are available as `-legacy.zip` and `-legacy.mrpack`. If you're playing on 1.21.5 with Modrinth, you'd grab `NANO-1.21.5-r5.0.0-legacy.mrpack`.
 
 <a name="archive-notes"></a>
 
 #### Quick Note
 
-If you're updating from [r4.0.0](Revisions/Revision%204.0.0.md), move your old mods out of the `mods` folder first.
+If you're updating from [r4.0.0](https://github.com/SirDanielIII/NANO/blob/r4.0.0/README.md), move your old mods out of the `mods` folder first.
 We've replaced a few mods, and the new ones don't always play nicely with the originals.
 
 <details>
 <summary>Which mods work together on my version of Minecraft?</summary>
 
 - **1.17.1** — The file named `soundphysics` is actually [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered/files/3804238). Don't install the original Sound Physics alongside it.
+- **1.18.2** — Polytone's custom colormaps are disabled with Sodium. Other features, like custom lightmaps, are still available.
 - **1.19.4** — You don't need ZConfig for Fast Noise on this version. CIT Resewn also comes with its own defaults.
 - **1.20.6 through 1.21.5** — NANO already includes Noisiumed, so leave out Noisium, Noisium Forked and Fast Noise.
-- **1.20.6** — Keep the versions of Sodium, Indium, Iris and Sodium Extra that come with NANO. Polytone conflicts with Sodium, and Nvidium still needs an older version of Sodium.
-- **1.21.1** — Sodium now does what Indium used to do, so you can leave Indium out. If you update Nuit, update Nuit Interop too. Nvidium is waiting for support for the bundled Sodium build.
+- **1.20.6** — Keep the versions of Sodium, Indium, Iris and Sodium Extra that come with NANO. Polytone conflicts with Sodium. Adding Nvidium would also need older Sodium, Iris, Indium and Sodium Extra builds, so it is left out.
+- **1.21.1** — Sodium now does what Indium used to do, so you can leave Indium out. If you update Nuit, update Nuit Interop too. Nvidium would need older builds of Sodium, Iris, More Culling and both Sodium settings add-ons, so it is left out.
 - **1.21.4 and 1.21.5** — Stick with MixinTrace Reloaded. Fabric sees it and the original MixinTrace as the same mod.
 - **1.21.5** — For OptiFine skies, you'll need both Nuit and Nuit Interop Continued. If you're using Enhanced Block Entities Reloaded, keep MatLib too.
 
@@ -32,25 +33,13 @@ We've replaced a few mods, and the new ones don't always play nicely with the or
 <summary>Why are some mods missing?</summary>
 
 - **1.16.5** — The available Searchables files aren't compatible. Controlling doesn't need it on this version.
-
 - **1.18.2 and earlier** — Earlier NANO tests crashed with Not Enough Crashes, and with Memory Leak Fix on 1.17.1 and 1.18.2. Those mods are still left out.
 - **1.17.1** — C2ME and Technopig are still left out after crashes in earlier NANO tests.
 - **1.18.2** — Sound Physics could leave you with no sound at all.
-- **1.19.4** — The copy of Polytone in r4.0.0 was for Forge on Minecraft 1.19.2.
 - **1.20.6 and later** — [Starlight development ended after 1.20.4](https://gist.github.com/Spottedleaf/6cc1acdd03a9b7ac34699bf5e8f1b85c).
 - **1.21.1** — Remove Reloading Screen is still left out after crashes in earlier NANO tests. The [published fix](https://github.com/dima-dencep/rrls/issues/232) addresses a different combination of mods.
-- **1.21.4** — [ScalableLux](https://modrinth.com/mod/scalablelux) speeds up lighting. Scalable Cat's Force, which came with r4.0.0, is an unrelated Scala library.
+- **1.21.4** — We left out Remove Reloading Screen because its default settings can cause Flashback to crash at startup. Sodium Options API already includes Forge Config API Port, so you won't need a separate JAR.
 - **1.21.4 and 1.21.5** — [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) skips both versions. The [other fork](https://modrinth.com/mod/cit-resewn-fork) lists them, but the files require different versions of Minecraft. We're using CitFancy on 1.21.4. It relies on parts of Minecraft's item renderer that changed in 1.21.5.
-
-</details>
-
-<details>
-<summary>Where can I find the exact files NANO uses?</summary>
-
-The [download list](Manifests/Downloads-r5.0.0.md#legacy) has links for each Minecraft version, including the files for Capes and Audio Output.
-
-On **1.20.6**, NANO still uses the same files for Memory Leak Fix and AdvancementInfo as r4.0.0, even though Modrinth only lists them up to 1.20.4.
-[CIT Resewn for 1.20.6](Manifests/Downloads-r5.0.0.md#minecraft-1206) comes from the original NANO ZIP.
 
 </details>
 
@@ -88,7 +77,7 @@ These mods aim towards making your FPS go brrrr.
 | [MoreCulling + Noisium Backport](https://modrinth.com/mod/moreculling-noisium-backport) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Skips drawing the sides of blocks you can't see and speeds up terrain generation. | [assemblycsharp](https://modrinth.com/user/assemblycsharp) |
 | [Noisiumed](https://modrinth.com/mod/noisiumed) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | Speeds up terrain generation in singleplayer. Replaces the original Noisium. | [imbavirus](https://modrinth.com/user/imbavirus) |
 | [Fast Noise](https://modrinth.com/mod/zfastnoise) | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | Speeds up terrain generation on 1.19.4. Do not combine with Noisium. | [ZenXArch](https://modrinth.com/user/ZenXArch) |
-| [Nvidium](https://modrinth.com/mod/nvidium) | ❌ | ❌ | ❌ | ✅ | ❌ | 🟡 | ❌ | ❌ | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
+| [Nvidium](https://modrinth.com/mod/nvidium) | ❌ | ❌ | ❌ | ✅ | ❌ | 🟡 | ✅ | ✅ | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
 | [Noxesium](https://modrinth.com/mod/noxesium) | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer bugs and lets compatible servers customize parts of the interface. | [Aeltumn](https://modrinth.com/user/Aeltumn) |
 | [Sodium](https://modrinth.com/mod/sodium) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Replaces the world renderer to improve frame rates and reduce stutter. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
 | [Phosphor](https://modrinth.com/mod/phosphor) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Speeds up Minecraft's lighting calculations on 1.16.5. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
@@ -97,7 +86,7 @@ These mods aim towards making your FPS go brrrr.
 | [Smooth Boot (Fabric)](https://modrinth.com/mod/smoothboot-fabric) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | Adjusts how Minecraft shares CPU time between tasks during startup. | [UltimateBoomer](https://modrinth.com/user/UltimateBoomer) |
 | [ThreadTweak](https://modrinth.com/mod/threadtweak) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | Adjusts how Minecraft schedules work across CPU threads. | [getchoo](https://modrinth.com/user/getchoo) |
 
-**Using Nvidium on 1.19.4?** You'll need an NVIDIA graphics card that supports mesh shaders. Nvidium turns itself off when you use shaders. If Minecraft keeps crashing, try removing Nvidium.
+**Using Nvidium?** You'll need an NVIDIA graphics card that supports mesh shaders. Nvidium turns itself off when you use shaders. If Minecraft keeps crashing, try removing Nvidium.
 
 ### OptiFine Features
 
@@ -145,7 +134,7 @@ These are included to improve the existing features in Minecraft.
 | [No Telemetry](https://modrinth.com/mod/no-telemetry) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Disables Minecraft's built-in telemetry. | [kb1000](https://modrinth.com/user/kb1000) |
 | [Not Enough Crashes](https://modrinth.com/mod/notenoughcrashes) | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | Identifies mods involved in a crash and can return you to the title screen. | [natanfudge](https://modrinth.com/user/natanfudge) |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Organizes Sodium's video settings into compact tabs and groups. | [FlashyReese](https://modrinth.com/user/FlashyReese) |
-| [Remove Reloading Screen](https://modrinth.com/mod/rrls) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | Reloads resource packs in the background so you can keep using the game. | [dima_dencep](https://modrinth.com/user/dima_dencep) |
+| [Remove Reloading Screen](https://modrinth.com/mod/rrls) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | Reloads resource packs in the background so you can keep using the game. | [dima_dencep](https://modrinth.com/user/dima_dencep) |
 | [Rp Vanilla CIT Fix](https://modrinth.com/mod/rp-vanilla-cit-fix) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | Fixes item model rules in vanilla resource packs. Requires YACL. | [danrus110](https://modrinth.com/user/danrus110) |
 | [fast-ip-ping](https://modrinth.com/mod/fast-ip-ping) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Skips reverse DNS lookups when pinging servers by IP address. | [fallen-breath](https://modrinth.com/user/fallen-breath) |
 | [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Checks more servers at once when refreshing the multiplayer list. | [JustAlittleWolf](https://modrinth.com/user/JustAlittleWolf) |
@@ -178,10 +167,11 @@ These are needed for some mods to work properly.
 | Name | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.4 | 1.20.6 | 1.21.1 | 1.21.4 | 1.21.5 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Builds settings screens for mods such as More Culling and Falling Leaves. | [shedaniel](https://modrinth.com/user/shedaniel) |
+| [Conditional Mixin](https://github.com/Fallen-Breath/conditional-mixin) | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | Lets More Culling choose which optimizations to apply alongside other mods. | [Fallen_Breath](https://github.com/Fallen-Breath) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Provides the Fabric features and events used by most mods in the pack. | [modmuss50](https://modrinth.com/user/modmuss50) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Runs mods written in Kotlin, including Capes and OptiGUI. | [modmuss50](https://modrinth.com/user/modmuss50) |
 | [MatLib](https://modrinth.com/mod/matlib) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | Provides the shared code used by Enhanced Block Entities Reloaded. | [Mat0u5](https://modrinth.com/user/Mat0u5) |
-| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | Loads Forge-style configuration files for Remove Reloading Screen. | [Fuzs](https://modrinth.com/user/Fuzs) |
+| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | Lets Fabric mods use Forge-style configuration files. | [Fuzs](https://modrinth.com/user/Fuzs) |
 | [Searchables](https://modrinth.com/mod/searchables) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Provides the search and filtering tools used by Controlling. | [jaredlll08](https://modrinth.com/user/jaredlll08) |
 | [Sodium Options API](https://modrinth.com/mod/sodium-options-api) | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | Lets add-ons put their own settings in Sodium's video options. | [Txni](https://modrinth.com/user/Txni) |
 | [TCDCommons API](https://modrinth.com/mod/tcdcommons) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | Provides shared components for Better Statistics Screen. | [TheCSDev](https://modrinth.com/user/TheCSDev) |
