@@ -14,8 +14,8 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.1. **Root** li
 | [26.3](#minecraft-263) | 60 | 14 | 74 |
 | [26.2](#minecraft-262) | 59 | 15 | 74 |
 | [26.1.2](#minecraft-2612) | 59 | 15 | 74 |
-| [1.21.11](#minecraft-12111) | 60 | 14 | 74 |
-| [1.21.10](#minecraft-12110) | 62 | 14 | 76 |
+| [1.21.11](#minecraft-12111) | 60 | 16 | 76 |
+| [1.21.10](#minecraft-12110) | 62 | 16 | 78 |
 
 ## Sources by Minecraft version
 
@@ -336,7 +336,7 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.1. **Root** li
 
 ### Minecraft 1.21.11
 
-[Current](#current) · 74 JARs
+[Current](#current) · 76 JARs
 
 | Folder | Mod | Download |
 | --- | --- | --- |
@@ -414,10 +414,12 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.1. **Root** li
 | Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.11-2.6.28.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/uaXPjKjo/voicechat-fabric-1.21.11-2.6.28.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.11.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/JTAZ57qO/Flashback-0.39.10-for-MC1.21.11.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
+| Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.21.1-2.1.5.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/jMyeVN81/pv-addon-replaymod-1.21.1-2.1.5.jar) |
+| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.11-2.6.27.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/LcmLujKZ/replaymod-1.21.11-2.6.27.jar) |
 
 ### Minecraft 1.21.10
 
-[Current](#current) · 76 JARs
+[Current](#current) · 78 JARs
 
 | Folder | Mod | Download |
 | --- | --- | --- |
@@ -497,3 +499,5 @@ Pick your Minecraft version to see the JARs included in NANO r5.0.1. **Root** li
 | Proximity Chat & Replays | Simple Voice Chat | [`voicechat-fabric-1.21.10-2.6.24.jar`](https://cdn.modrinth.com/data/9eGKb6K1/versions/yUN25Nzt/voicechat-fabric-1.21.10-2.6.24.jar) |
 | Proximity Chat & Replays/Flashback | Flashback | [`Flashback-0.39.10-for-MC1.21.10.jar`](https://cdn.modrinth.com/data/4das1Fjq/versions/bogJfMGT/Flashback-0.39.10-for-MC1.21.10.jar) |
 | Proximity Chat & Replays/Flashback | pv-addon-flashback | [`pv-addon-flashback-1.0.0-beta.10+1.21.1.jar`](https://cdn.modrinth.com/data/mgqpALAH/versions/lnWRDeJY/pv-addon-flashback-1.0.0-beta.10%2B1.21.1.jar) |
+| Proximity Chat & Replays/Replay Mod | pv-addon-replaymod | [`pv-addon-replaymod-1.21.1-2.1.4.jar`](https://cdn.modrinth.com/data/4iTfB0AP/versions/OeAfPp3n/pv-addon-replaymod-1.21.1-2.1.4.jar) |
+| Proximity Chat & Replays/Replay Mod | Replay Mod | [`replaymod-1.21.10-2.6.25.jar`](https://cdn.modrinth.com/data/Nv2fQJo5/versions/lwciuNZ7/replaymod-1.21.10-2.6.25.jar) |

@@ -549,10 +549,11 @@
       "legacy": false,
       "archive": "NANO-1.21.11-r5.0.1.zip",
       "profile": "NANO-1.21.11-r5.0.1.mrpack",
-      "choices": {"voice": {"mods": ["plasmovoice", "voicechat"], "recommendedMax": 1}, "recorder": {"mods": ["flashback"], "recommendedMax": 1}},
+      "choices": {"voice": {"mods": ["plasmovoice", "voicechat"], "recommendedMax": 1}, "recorder": {"mods": ["flashback", "replaymod"], "recommendedMax": 1}},
       "requires": {
         "craftpresence": ["unilib"],
         "pv-addon-flashback": ["fabric-api", "flashback", "plasmovoice"],
+        "pv-addon-replaymod": ["plasmovoice", "replaymod"],
         "advancements_reloaded": ["cloth-config"],
         "betterstats": ["fabric-api", "tcdcommons"],
         "capes": ["fabric-language-kotlin"],
@@ -583,14 +584,14 @@
         "presencefootsteps": ["fabric-api"],
         "flashback": ["fabric-api"]
       },
-      "conflicts": [
-        {"mods": ["plasmovoice", "replaymod"], "text": "Adding Replay Mod alongside Plasmo Voice can cause an OpenAL crash when quitting Minecraft on Windows."}
-      ],
+      "conflicts": [],
       "keepTogether": [
+        ["replaymod", "viafabricplus"],
         ["sodium", "sodium-extra", "reeses-sodium-options", "nvidium"]
       ],
       "notes": [
-        {"mods": ["plasmovoice", "flashback"], "text": "If you use Plasmo Voice, choose Flashback instead of installing Replay Mod separately."},
+        {"mods": ["replaymod", "viafabricplus"], "text": "Keep the included Replay Mod and ViaFabricPlus builds together."},
+        {"mods": ["plasmovoice", "replaymod"], "text": "On Windows, recording with Replay Mod while Plasmo Voice is active can cause an OpenAL crash when closing Minecraft. In testing, the world saved and the game returned to the title screen normally. The crash occurred only when quitting the game. To avoid this, use Flashback with pv-addon-flashback instead of Replay Mod."},
         {"mods": ["flashback", "pv-addon-flashback"], "text": "On playback, check that Plasmo Voice audio follows the Flashback camera."},
         {"mods": ["entity_sound_features", "polytone", "placeholder-api"], "text": "Check custom sounds, particles and chat gradients with your resource pack."},
         {"mods": ["nvidium"], "text": "Nvidium runs on GTX 16-series and RTX cards when shaders are off."},
@@ -672,7 +673,9 @@
         "plasmovoice": {"name": "Plasmo Voice", "path": "Proximity Chat & Replays/plasmovoice-fabric-1.21.11-2.2.2.jar", "group": "voice", "enabledByDefault": false, "profilePath": "mods/plasmovoice-fabric-1.21.11-2.2.2.jar.disabled"},
         "voicechat": {"name": "Simple Voice Chat", "path": "Proximity Chat & Replays/voicechat-fabric-1.21.11-2.6.28.jar", "group": "voice", "enabledByDefault": false, "profilePath": "mods/voicechat-fabric-1.21.11-2.6.28.jar.disabled"},
         "flashback": {"name": "Flashback", "path": "Proximity Chat & Replays/Flashback/Flashback-0.39.10-for-MC1.21.11.jar", "group": "recorder", "enabledByDefault": false, "profilePath": "mods/Flashback-0.39.10-for-MC1.21.11.jar.disabled"},
-        "pv-addon-flashback": {"name": "pv-addon-flashback", "path": "Proximity Chat & Replays/Flashback/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar", "group": "voice-addon", "enabledByDefault": false, "profilePath": "mods/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar.disabled"}
+        "pv-addon-flashback": {"name": "pv-addon-flashback", "path": "Proximity Chat & Replays/Flashback/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar", "group": "voice-addon", "enabledByDefault": false, "profilePath": "mods/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar.disabled"},
+        "pv-addon-replaymod": {"name": "pv-addon-replaymod", "path": "Proximity Chat & Replays/Replay Mod/pv-addon-replaymod-1.21.1-2.1.5.jar", "group": "voice-addon", "enabledByDefault": false, "profilePath": "mods/pv-addon-replaymod-1.21.1-2.1.5.jar.disabled"},
+        "replaymod": {"name": "Replay Mod", "path": "Proximity Chat & Replays/Replay Mod/replaymod-1.21.11-2.6.27.jar", "group": "recorder", "enabledByDefault": false, "profilePath": "mods/replaymod-1.21.11-2.6.27.jar.disabled"}
       }
     },
     "1.21.10": {
@@ -683,10 +686,11 @@
       "legacy": false,
       "archive": "NANO-1.21.10-r5.0.1.zip",
       "profile": "NANO-1.21.10-r5.0.1.mrpack",
-      "choices": {"voice": {"mods": ["plasmovoice", "voicechat"], "recommendedMax": 1}, "recorder": {"mods": ["flashback"], "recommendedMax": 1}},
+      "choices": {"voice": {"mods": ["plasmovoice", "voicechat"], "recommendedMax": 1}, "recorder": {"mods": ["flashback", "replaymod"], "recommendedMax": 1}},
       "requires": {
         "craftpresence": ["unilib"],
         "pv-addon-flashback": ["fabric-api", "flashback", "plasmovoice"],
+        "pv-addon-replaymod": ["plasmovoice", "replaymod"],
         "advancements_reloaded": ["cloth-config"],
         "architectury": ["fabric-api"],
         "betterstats": ["architectury", "fabric-api", "tcdcommons"],
@@ -718,16 +722,18 @@
         "presencefootsteps": ["fabric-api"],
         "flashback": ["fabric-api"]
       },
-      "conflicts": [
-        {"mods": ["plasmovoice", "replaymod"], "text": "Adding Replay Mod alongside Plasmo Voice can cause an OpenAL crash when quitting Minecraft on Windows."}
-      ],
+      "conflicts": [],
       "keepTogether": [
+        ["replaymod", "viafabricplus"],
         ["voicechat", "sound_physics_remastered"],
+        ["plasmovoice", "pv-addon-replaymod"],
         ["sodium", "sodium-extra", "reeses-sodium-options", "nvidium"]
       ],
       "notes": [
+        {"mods": ["replaymod", "viafabricplus"], "text": "Keep the included Replay Mod and ViaFabricPlus builds together."},
         {"mods": ["voicechat", "sound_physics_remastered"], "text": "Keep the included Simple Voice Chat with Sound Physics Remastered."},
-        {"mods": ["plasmovoice", "flashback"], "text": "If you use Plasmo Voice, choose Flashback instead of installing Replay Mod separately."},
+        {"mods": ["plasmovoice", "pv-addon-replaymod"], "text": "Newer pv-addon-replaymod builds need a newer version of Plasmo Voice."},
+        {"mods": ["plasmovoice", "replaymod"], "text": "On Windows, recording with Replay Mod while Plasmo Voice is active can cause an OpenAL crash when closing Minecraft. In testing, the world saved and the game returned to the title screen normally. The crash occurred only when quitting the game. To avoid this, use Flashback with pv-addon-flashback instead of Replay Mod."},
         {"mods": ["midnightcontrols"], "text": "MidnightControls may show the default icons instead of the Bedrock or Legacy icons."},
         {"mods": ["nvidium"], "text": "Nvidium runs on GTX 16-series and RTX cards when shaders are off."},
         {"mods": ["distanthorizons"], "text": "For Distant Horizons, choose a compatible shader pack or turn shaders off."},
@@ -809,7 +815,9 @@
         "plasmovoice": {"name": "Plasmo Voice", "path": "Proximity Chat & Replays/plasmovoice-fabric-1.21.9-2.1.8.jar", "group": "voice", "enabledByDefault": false, "profilePath": "mods/plasmovoice-fabric-1.21.9-2.1.8.jar.disabled"},
         "voicechat": {"name": "Simple Voice Chat", "path": "Proximity Chat & Replays/voicechat-fabric-1.21.10-2.6.24.jar", "group": "voice", "enabledByDefault": false, "profilePath": "mods/voicechat-fabric-1.21.10-2.6.24.jar.disabled"},
         "flashback": {"name": "Flashback", "path": "Proximity Chat & Replays/Flashback/Flashback-0.39.10-for-MC1.21.10.jar", "group": "recorder", "enabledByDefault": false, "profilePath": "mods/Flashback-0.39.10-for-MC1.21.10.jar.disabled"},
-        "pv-addon-flashback": {"name": "pv-addon-flashback", "path": "Proximity Chat & Replays/Flashback/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar", "group": "voice-addon", "enabledByDefault": false, "profilePath": "mods/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar.disabled"}
+        "pv-addon-flashback": {"name": "pv-addon-flashback", "path": "Proximity Chat & Replays/Flashback/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar", "group": "voice-addon", "enabledByDefault": false, "profilePath": "mods/pv-addon-flashback-1.0.0-beta.10+1.21.1.jar.disabled"},
+        "pv-addon-replaymod": {"name": "pv-addon-replaymod", "path": "Proximity Chat & Replays/Replay Mod/pv-addon-replaymod-1.21.1-2.1.4.jar", "group": "voice-addon", "enabledByDefault": false, "profilePath": "mods/pv-addon-replaymod-1.21.1-2.1.4.jar.disabled"},
+        "replaymod": {"name": "Replay Mod", "path": "Proximity Chat & Replays/Replay Mod/replaymod-1.21.10-2.6.25.jar", "group": "recorder", "enabledByDefault": false, "profilePath": "mods/replaymod-1.21.10-2.6.25.jar.disabled"}
       }
     }
   }

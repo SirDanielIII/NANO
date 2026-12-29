@@ -10,11 +10,6 @@
 - **Distant Horizons** is available in the Experimental folder. The [26.4.1 pack](Manifests/Downloads-r5.0.1.md#minecraft-2641) includes 53 core mods and 12 extras.
 - To use Nvidium on 26.4.1, set **Graphics API** to **Prefer OpenGL** and restart Minecraft with shaders off.
 
-### 🔧 Windows audio fix for 1.21.10 and 1.21.11
-
-- Recording with Replay Mod while Plasmo Voice is active could leave audio devices open and crash Minecraft on exit. These two packs now use **Flashback** and **pv-addon-flashback** for recording. Both voice clients are still included.
-- If you installed the original r5.0.1 build for either version, remove **Replay Mod** and **pv-addon-replaymod** or import the updated profile as a new instance. No audio driver override is required.
-
 ### 🔧 Mod updates
 
 - Updated BadOptimizations, Entity Model Features, Entity Texture Features, MatLib and Distant Horizons across all six current versions.
@@ -27,7 +22,7 @@
 ### Compatibility tests
 
 - Tested all six versions in singleplayer with every mod enabled on Fabric Loader 0.20.1. Each test included creating a world, walking, saving and quitting.
-- Retested both corrected packs with default Windows audio and all included mods enabled.
+- On **1.21.10 and 1.21.11**, Replay Mod and `pv-addon-replaymod` are included as optional extras. On Windows, recording with Replay Mod while Plasmo Voice was active triggered an OpenAL crash only when closing Minecraft, after the world had saved and the title screen had appeared.
 
 ## 🔄 Revision 5.0.0
 
