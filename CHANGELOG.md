@@ -2,6 +2,28 @@
 
 [Current mod list](README.md#mod-list) · [Legacy mod list](LegacyVersions.md#mod-list) · [Earlier revisions](#earlier-revisions)
 
+## 🔄 Revision 5.0.1
+
+### ✅ Back on Minecraft 26.4.1
+
+- Restored **Nvidium**, **Capes**, **CIT Resewn Continuation**, **Continuity**, **Logical Zoom** and **OptiGUI** to the core pack.
+- To use Nvidium on 26.4.1, set **Graphics API** to **Prefer OpenGL** and restart Minecraft with shaders off.
+- Brought back **Distant Horizons** in the Experimental folder. The [26.4.1 pack](Manifests/Downloads-r5.0.1.md#minecraft-2641) now includes 53 core mods and 12 extras.
+
+### 🔧 Mod updates
+
+- Updated BadOptimizations, Entity Model Features, Entity Texture Features, MatLib and Distant Horizons across all six current versions.
+- Updated Animatica Refabricated, C2ME and ModernFix-mVUS on 26.x.
+- Updated Nvidium, Sodium, Sodium Extra and Reese's Sodium Options together on 26.3.
+- Updated Fabric API, ViaFabricPlus, Flashback and Falling Leaves on 26.4.1, plus other compatible builds in the [full download list](Manifests/Downloads-r5.0.1.md).
+- Kept Fabric Loader **0.20.1**. All eight [legacy packs](Manifests/r5.0.0/Downloads-r5.0.0.md#legacy) remain on r5.0.0.
+- Updated the [installer data](Manifests/README.md) and the compatibility notes in each ZIP and Modrinth profile.
+
+### Compatibility tests
+
+- Tested all six versions in singleplayer with every mod enabled on Fabric Loader 0.20.1. Each test included creating a world, walking, saving and quitting.
+- On Windows, 1.21.10 and 1.21.11 with all extras enabled needed `ALSOFT_DRIVERS=dsound` in the test launcher to avoid an `OpenAL.dll` crash on exit. Both core packs passed with default audio.
+
 ## 🔄 Revision 5.0.0
 
 ### 📝 Minecraft Versions
@@ -9,9 +31,9 @@
 - Updated NANO for **1.21.10** and added support for **1.21.11**.
 - Added support for **26.1.2, 26.2, 26.3 and 26.4.1**.
 - Updated all eight [legacy packages](LegacyVersions.md) for **1.16.5 through 1.21.5** and added `-legacy` to their filenames.
-- Added [direct mod downloads](Manifests/Downloads-r5.0.0.md) for all 14 packages.
+- Added [direct mod downloads](Manifests/r5.0.0/Downloads-r5.0.0.md) for all 14 packages.
 - Added Modrinth profiles for all 14 versions, with the core mods enabled and the extras turned off.
-- Simplified the compatibility notes and added [installer data](Manifests/README.md) for each version.
+- Simplified the compatibility notes and added [installer data](Manifests/r5.0.0/README.md) for each version.
 
 ### ✅ Additions & Replacements
 
@@ -49,6 +71,7 @@
 
 ## Earlier revisions
 
+- [Revision 5.0.0](Revisions/Revision%205.0.0.md) · [Downloads and installer data](Manifests/r5.0.0/README.md)
 - [Revision 4.0.0](https://github.com/SirDanielIII/NANO/blob/r4.0.0/README.md)
 - [Revision 3.2.0](https://github.com/SirDanielIII/NANO/blob/r4.0.0/Revisions/Revision%203.2.0.md)
 - [Revision 3.1](https://github.com/SirDanielIII/NANO/blob/r4.0.0/Revisions/Revision%203.1.md)

@@ -2,12 +2,16 @@
 
 [NANO](../README.md) · [Legacy versions](../LegacyVersions.md)
 
-- Find the exact JARs for each Minecraft version in the [r5.0.0 download list](Downloads-r5.0.0.md).
-- Use the [r5.0.0 installer data](Compatibility-r5.0.0.json) for file paths, default settings and compatibility rules.
+Pick the revision that matches your download. The download lists link to each JAR. The installer data describes file paths, defaults and compatibility rules.
+
+| Revision | Minecraft | Downloads | Installer data |
+| --- | --- | --- | --- |
+| r5.0.1 | 1.21.10, 1.21.11, 26.1.2, 26.2, 26.3, 26.4.1 | [Current mods](Downloads-r5.0.1.md) | [Compatibility JSON](Compatibility-r5.0.1.json) |
+| [r5.0.0](r5.0.0/README.md) | All 14 versions, including the eight legacy packs | [Legacy mods](r5.0.0/Downloads-r5.0.0.md#legacy) · [All mods](r5.0.0/Downloads-r5.0.0.md) | [Compatibility JSON](r5.0.0/Compatibility-r5.0.0.json) |
 
 ## Schema version 1
 
-For Minecraft 1.21.5, read `profiles["1.21.5"]`. Each ZIP and Modrinth profile includes its own entry as `NANO/Compatibility.json`. The matching `Compatibility.txt` is for players.
+For Minecraft 26.4.1, read `profiles["26.4.1"]` in the r5.0.1 JSON. For a legacy version such as 1.21.5, read `profiles["1.21.5"]` in the r5.0.0 JSON. Each ZIP and Modrinth profile includes its own entry as `NANO/Compatibility.json`. The matching `Compatibility.txt` is for players.
 
 All files are UTF-8. Minecraft versions, loader versions and revisions are strings. Match the exact `minecraft`, `revision`, `loader.id` and `loader.version`. Check `schemaVersion` before reading the rules.
 

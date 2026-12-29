@@ -2,13 +2,13 @@
 
 The definitive Fabric performance modpack that aims to eliminate the need for OptiFine, **FOREVER**.
 
-#### Modpack Revision: `5.0.0`
+#### Modpack Revision: `5.0.1`
 
-#### Fabric Loader: `0.20.1` for all 14 Minecraft versions
+#### Fabric Loader: `0.20.1` for all six current Minecraft versions
 
 <a name="changelog"></a>
 
-[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](#how-to-install--use) · [Mod lists](#minecraft-versions) · [Mod downloads](Manifests/Downloads-r5.0.0.md) · [Changelog](CHANGELOG.md)
+[Download NANO](https://github.com/SirDanielIII/NANO/releases/) · [Installation](#how-to-install--use) · [Mod lists](#minecraft-versions) · [Mod downloads](Manifests/Downloads-r5.0.1.md) · [Changelog](CHANGELOG.md)
 
 ## What is [OptiFine](https://www.optifine.net/home) & [Sodium](https://modrinth.com/mod/sodium)?
 
@@ -47,10 +47,10 @@ for me to force it down my friends' throats 😅). Hope you guys enjoy it.
 
 | Mod list | Minecraft versions | Example ZIP |
 | --- | --- | --- |
-| [Current](#mod-list) | 1.21.10, 1.21.11, 26.1.2, 26.2, 26.3, 26.4.1 | `NANO-26.4.1-r5.0.0.zip` |
+| [Current](#mod-list) | 1.21.10, 1.21.11, 26.1.2, 26.2, 26.3, 26.4.1 | `NANO-26.4.1-r5.0.1.zip` |
 | [Legacy](LegacyVersions.md) | 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.6, 1.21.1, 1.21.4, 1.21.5 | `NANO-1.21.5-r5.0.0-legacy.zip` |
 
-Both groups use revision 5.0.0. The `-legacy` suffix identifies packages for older Minecraft versions.
+Use [r5.0.1](https://github.com/SirDanielIII/NANO/releases/tag/r5.0.1) for the six current versions. The eight legacy packs remain on [r5.0.0](https://github.com/SirDanielIII/NANO/releases/tag/r5.0.0) and have `-legacy` in their filenames.
 
 ## How to Install & Use
 
@@ -62,7 +62,7 @@ The profile includes Fabric Loader 0.20.1 and all the mods. Only the core mods a
 ### Manual ZIP installation
 
 1. [Install Fabric](https://fabricmc.net/use/installer/) with **Loader 0.20.1** for your exact Minecraft version.
-2. Download the matching **r5.0.0** ZIP from [NANO Releases](https://github.com/SirDanielIII/NANO/releases/) and extract it outside your game directory.
+2. Download the matching ZIP from [NANO Releases](https://github.com/SirDanielIII/NANO/releases/) and extract it outside your game directory.
 3. Open your launcher's game directory. Move any previous mods to a backup folder outside `mods`. Create `mods` if it doesn't exist.
 4. Copy only the JARs at the top level of the extracted ZIP into `mods`. Start Minecraft with the Fabric profile.
 5. Once the game loads, close it. Copy any extras you want into `mods`.
@@ -96,7 +96,7 @@ In the Minecraft Launcher, open **Installations**, edit your Fabric profile and 
 
 ## Mod List
 
-`✅ → Included` `🟡 → Awaiting Update` `❌ → Not Included`
+`✅ → Included` `🟡 → Awaiting Compatible Update` `❌ → Not Included`
 
 ### Performance
 
@@ -117,7 +117,7 @@ These mods aim towards making your FPS go brrrr.
 | [Noisium Forked](https://modrinth.com/mod/noisiumforked) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | Speeds up world generation through 26.2. Use only one Noisium variant. | [Coredex](https://modrinth.com/user/Coredex) |
 | [Fast Noise](https://modrinth.com/mod/zfastnoise) | ❌ | ❌ | ❌ | ❌ | ✅ | 🟡 | Speeds up terrain generation. Requires ZConfig and replaces Noisium Forked. | [ZenXArch](https://modrinth.com/user/ZenXArch) |
 | [Noxesium](https://modrinth.com/mod/noxesium) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Fixes multiplayer bugs and lets compatible servers customize parts of the interface. | [Aeltumn](https://modrinth.com/user/Aeltumn) |
-| [Nvidium](https://modrinth.com/mod/nvidium) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. | [cortex](https://modrinth.com/user/cortex) |
+| [Nvidium](https://modrinth.com/mod/nvidium) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Uses NVIDIA mesh shaders to render more chunks. Requires a supported GPU and disables itself with shader packs. On **26.4.1**, set **Graphics API** to **Prefer OpenGL** and restart Minecraft. | [cortex](https://modrinth.com/user/cortex) |
 | [Sodium](https://modrinth.com/mod/sodium) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Replaces the world renderer to improve frame rates and reduce stutter. | [jellysquid3](https://modrinth.com/user/jellysquid3) |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up light updates when chunks load or blocks change. | [ishland](https://modrinth.com/user/ishland) |
 | [ThreadTweak](https://modrinth.com/mod/threadtweak) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | Adjusts how Minecraft schedules work across CPU threads. | [getchoo](https://modrinth.com/user/getchoo) |
@@ -129,9 +129,9 @@ These mods should emulate all if not most of OptiFine's features.
 | Name | 1.21.10 | 1.21.11 | 26.1.2 | 26.2 | 26.3 | 26.4.1 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Animatica Refabricated](https://modrinth.com/mod/animaticarefabricated) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Plays OptiFine and MCPatcher texture animations. Replaces the original Animatica. | [Coredex](https://modrinth.com/user/Coredex) |
-| [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Loads OptiFine and MCPatcher custom item textures and models. Requires Fabric API. | [Thickstick](https://modrinth.com/user/Thickstick) |
-| [Capes](https://modrinth.com/mod/capes) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Displays capes from OptiFine, LabyMod and other cape providers. | [caelthecolher](https://modrinth.com/user/caelthecolher) |
-| [Continuity](https://modrinth.com/mod/continuity) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Connects textures across adjacent blocks and supports glowing block and item textures. | [peppercode1](https://modrinth.com/user/peppercode1) |
+| [CIT Resewn Continuation](https://modrinth.com/mod/cit-resewn-continuation) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads OptiFine and MCPatcher custom item textures and models. Requires Fabric API. | [Thickstick](https://modrinth.com/user/Thickstick) |
+| [Capes](https://modrinth.com/mod/capes) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Displays capes from OptiFine, LabyMod and other cape providers. | [caelthecolher](https://modrinth.com/user/caelthecolher) |
+| [Continuity](https://modrinth.com/mod/continuity) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Connects textures across adjacent blocks and supports glowing block and item textures. | [peppercode1](https://modrinth.com/user/peppercode1) |
 | [Entity Model Features (EMF)](https://modrinth.com/mod/entity-model-features) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads custom mob models and animations from OptiFine resource packs. Requires ETF. | [Traben](https://modrinth.com/user/Traben) |
 | [Entity Sound Features (ESF)](https://modrinth.com/mod/esf) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Lets packs vary mob sounds using OptiFine-style rules. Requires EMF and ETF. | [Traben](https://modrinth.com/user/Traben) |
 | [Entity Texture Features (ETF)](https://modrinth.com/mod/entitytexturefeatures) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Adds random, custom and glowing textures for mobs and other entities. | [Traben](https://modrinth.com/user/Traben) |
@@ -142,8 +142,8 @@ These mods should emulate all if not most of OptiFine's features.
 | [Iris Shaders](https://modrinth.com/mod/iris) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Runs shader packs alongside Sodium, including many packs made for OptiFine. | [coderbot](https://modrinth.com/user/coderbot) |
 | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes held torches, dropped items and glowing entities light up their surroundings. | [LambdAurora](https://modrinth.com/user/LambdAurora) |
 | [Polytone](https://modrinth.com/mod/polytone) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Lets packs customize biome colors, lightmaps and block sounds. | [MehVahdJukaar](https://modrinth.com/user/MehVahdJukaar) |
-| [Logical Zoom](https://modrinth.com/mod/logical-zoom) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Zooms in on distant objects while you hold a key. | [LogicalGeekBoy](https://modrinth.com/user/LogicalGeekBoy) |
-| [OptiGUI](https://modrinth.com/mod/optigui) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Lets resource packs change container and menu textures using OptiFine rules. | [opekope2](https://modrinth.com/user/opekope2) |
+| [Logical Zoom](https://modrinth.com/mod/logical-zoom) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Zooms in on distant objects while you hold a key. | [LogicalGeekBoy](https://modrinth.com/user/LogicalGeekBoy) |
+| [OptiGUI](https://modrinth.com/mod/optigui) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Lets resource packs change container and menu textures using OptiFine rules. | [opekope2](https://modrinth.com/user/opekope2) |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Adds controls for animations, particles and other visual effects to Sodium. | [FlashyReese](https://modrinth.com/user/FlashyReese) |
 
 ### Utility
@@ -184,7 +184,7 @@ Doesn't add new content and/or change the core game mechanics. They just complem
 
 ### Libraries
 
-These are needed for some mods to work properly.
+These libraries support other mods in the pack. On 26.4.1, Architectury and YACL carry over from r5.0.0, though no bundled mod lists either as a required dependency.
 
 | Name | 1.21.10 | 1.21.11 | 26.1.2 | 26.2 | 26.3 | 26.4.1 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -209,7 +209,7 @@ Fun mods that can be useful, and don't really belong in the core NANO package.
 | [AppleSkin](https://modrinth.com/mod/appleskin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Shows food saturation and previews how much hunger a food item restores. | [squeek502](https://modrinth.com/user/squeek502) |
 | [CraftPresence](https://modrinth.com/mod/craftpresence) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Customizes the Minecraft activity shown on your Discord profile. Requires UniLib. | [CDAGaming_](https://modrinth.com/user/CDAGaming) |
 | [UniLib](https://modrinth.com/mod/unilib) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Provides the shared utilities that CraftPresence needs. | [CDAGaming](https://modrinth.com/user/CDAGaming) |
-| [Dark Loading Screen](https://modrinth.com/mod/dark-loading-screen) | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | Gives the loading screen a darker background. | [A5b84](https://modrinth.com/user/A5b84) |
+| [Dark Loading Screen](https://modrinth.com/mod/dark-loading-screen) | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | Gives the loading screen a darker background. Conflicts with Remove Reloading Screen on 26.x. | [A5b84](https://modrinth.com/user/A5b84) |
 | [Falling Leaves](https://modrinth.com/mod/fallingleaves) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Adds falling leaf particles beneath trees. | [randommcsomethin](https://modrinth.com/user/randommcsomethin) |
 | [MidnightControls](https://modrinth.com/mod/midnightcontrols) | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | Adds gamepad support and customizable controls. | [Motschen](https://modrinth.com/user/Motschen) |
 | [Presence Footsteps](https://modrinth.com/mod/presence-footsteps) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Changes footstep sounds based on movement and the surface underfoot. | [Sollace](https://modrinth.com/user/Sollace) |
@@ -218,10 +218,12 @@ Fun mods that can be useful, and don't really belong in the core NANO package.
 
 ## Proximity Chat & Replay Mods
 
-- It is recommended to choose **either** Flashback **or** Replay Mod for the best experience.
+- Pick one recorder if you want to record gameplay. On **26.4.1**, use **Flashback**. On earlier versions, you can choose **Flashback** or **Replay Mod**.
 
 - You can keep [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric)
   and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) with either recorder.
+
+- **Windows, 1.21.10 and 1.21.11** — If Minecraft saves the world but crashes in `OpenAL.dll` on exit with all extras enabled, set the environment variable `ALSOFT_DRIVERS=dsound` for that launcher instance and restart Minecraft. The core packs worked with default audio in testing.
 
 ### Replays
 
@@ -245,4 +247,4 @@ A folder containing alternative/experimental mods (in regard to the modpack) tha
 
 | Name | 1.21.10 | 1.21.11 | 26.1.2 | 26.2 | 26.3 | 26.4.1 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Draws distant terrain at lower detail so you can see beyond the normal render distance. <br/><br/>⚠️ [See shader compatibility here](https://gist.github.com/Steveplays28/52db568f297ded527da56dbe6deeec0e). | [jeseibel](https://modrinth.com/user/jeseibel) |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Draws distant terrain at lower detail so you can see beyond the normal render distance. <br/><br/>⚠️ [See shader compatibility here](https://gist.github.com/Steveplays28/52db568f297ded527da56dbe6deeec0e). | [jeseibel](https://modrinth.com/user/jeseibel) |
