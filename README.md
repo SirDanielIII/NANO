@@ -218,19 +218,19 @@ Fun mods that can be useful, and don't really belong in the core NANO package.
 
 ## Proximity Chat & Replay Mods
 
-- Pick one recorder if you want to record gameplay. On **26.4.1**, use **Flashback**. On earlier versions, you can choose **Flashback** or **Replay Mod**.
+- **Flashback** is included on all six versions. On **26.1.2, 26.2 and 26.3**, you can also choose **Replay Mod**. Enable one recorder at a time.
 
 - You can keep [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric)
   and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) with either recorder.
 
-- **Windows, 1.21.10 and 1.21.11** — If Minecraft saves the world but crashes in `OpenAL.dll` on exit with all extras enabled, set the environment variable `ALSOFT_DRIVERS=dsound` for that launcher instance and restart Minecraft. The core packs worked with default audio in testing.
+- **1.21.10 and 1.21.11** — Recording with Replay Mod while Plasmo Voice is active can crash Minecraft on exit in Windows. Use Flashback with `pv-addon-flashback` to record Plasmo Voice. If you installed the first r5.0.1 build, remove `replaymod` and `pv-addon-replaymod` or install the updated pack in a fresh profile.
 
 ### Replays
 
 | Name | 1.21.10 | 1.21.11 | 26.1.2 | 26.2 | 26.3 | 26.4.1 | Description | Author |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Replay Mod](https://modrinth.com/mod/replaymod) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Records gameplay so you can replay it from different camera angles. | [Johni0702](https://modrinth.com/user/Johni0702) |
-| [pv-addon-replaymod](https://modrinth.com/mod/pv-addon-replaymod) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | Records Plasmo Voice audio in Replay Mod. Requires both mods. | [kpids](https://modrinth.com/user/kpids) |
+| [Replay Mod](https://modrinth.com/mod/replaymod) | ❌ | ❌ | ✅ | ✅ | ✅ | 🟡 | Records gameplay so you can replay it from different camera angles. | [Johni0702](https://modrinth.com/user/Johni0702) |
+| [pv-addon-replaymod](https://modrinth.com/mod/pv-addon-replaymod) | ❌ | ❌ | ✅ | ✅ | ✅ | 🟡 | Records Plasmo Voice audio in Replay Mod. Requires both mods. | [kpids](https://modrinth.com/user/kpids) |
 | [Flashback](https://modrinth.com/mod/flashback) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Records and edits replays with camera keyframes. Includes Simple Voice Chat support. | [Moulberry](https://modrinth.com/user/Moulberry) |
 | [pv-addon-flashback](https://modrinth.com/mod/pv-addon-flashback) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Records Plasmo Voice audio in Flashback. Requires both mods. | [Apehum](https://modrinth.com/user/Apehum) |
 
